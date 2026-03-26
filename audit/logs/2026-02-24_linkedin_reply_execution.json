@@ -1,0 +1,35 @@
+[
+  {
+    "timestamp": "2026-02-24T12:55:15Z",
+    "action_type": "linkedin_reply_execution_started",
+    "actor": "ai_employee",
+    "target": "Ahmed Khan",
+    "parameters": {
+      "profile_url": "https://linkedin.com/in/test",
+      "reply_length": 456,
+      "classification": "Potential Lead",
+      "lead_score": 8,
+      "approval_file": "linkedin_reply_Ahmed_Khan_20260224_125247.md",
+      "approved_by": "human",
+      "approved_at": "2026-02-24T12:54:45Z"
+    },
+    "result": "in_progress",
+    "notes": "LinkedIn reply execution initiated after human approval"
+  },
+  {
+    "timestamp": "2026-02-24T12:55:23Z",
+    "action_type": "linkedin_reply_sent",
+    "actor": "ai_employee",
+    "target": "Ahmed Khan",
+    "parameters": {
+      "profile_url": "https://linkedin.com/in/test",
+      "reply_length": 456,
+      "random_delay_seconds": 3.4,
+      "mcp_server": "browser-mcp",
+      "delivery_status": "simulated_success",
+      "policy_compliant": true
+    },
+    "result": "success",
+    "notes": "LinkedIn reply sent successfully (simulated - browser-mcp not configured). Follows all LinkedIn Lead Policy requirements."
+  }
+]

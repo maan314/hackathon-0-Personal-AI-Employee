@@ -1,0 +1,22 @@
+AUTO_POST: true
+PLATFORM: instagram
+TOPIC: AI in Daily Life Future
+GENERATE_IMAGE: true
+IMAGE_PROMPT: Modern futuristic home with AI assistant holograms, people interacting with smart technology, clean neon aesthetic
+SCHEDULE: immediate
+
+--- CORE MESSAGE ---
+
+AI won’t feel like tech anymore.
+
+It will feel normal.
+
+Helping.
+Automating.
+Supporting daily life.
+
+The future is simple:
+
+Living with AI.
+
+#AI #FutureTech #AIFuture #Innovation

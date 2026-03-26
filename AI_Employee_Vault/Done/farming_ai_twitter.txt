@@ -1,0 +1,18 @@
+AUTO_POST: true
+PLATFORM: twitter
+TOPIC: AI in Farming 2026
+GENERATE_IMAGE: true
+IMAGE_PROMPT: Minimal futuristic farm with AI drones and smart sensors, clean tech style, green and digital theme
+SCHEDULE: immediate
+
+--- CORE MESSAGE ---
+
+AI in farming (2026):
+
+Smarter crops.
+Better yields.
+Less guesswork.
+
+Agriculture is becoming data-driven.
+
+#AI #Farming #AgriTech #FutureTech

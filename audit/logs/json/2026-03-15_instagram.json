@@ -1,0 +1,82 @@
+[
+  {
+    "timestamp": "2026-03-15T09:05:45Z",
+    "action": "instagram_post",
+    "platform": "instagram",
+    "status": "failed",
+    "details": {
+      "content_preview": "The brain inspired the future of AI.\n\nNeural Networks are the technology behind modern artificial in"
+    },
+    "error": "Error during posting: Locator.click: Target page, context or browser has been closed\nCall log:\n  - waiting for locator(\"button:has-text(\\\"Next\\\")\").first\n"
+  },
+  {
+    "timestamp": "2026-03-15T09:09:13Z",
+    "action": "instagram_post",
+    "platform": "instagram",
+    "status": "failed",
+    "details": {
+      "content_preview": "The brain inspired the future of AI.\n\nNeural Networks are the technology behind modern artificial in"
+    },
+    "error": "Error during posting: [WinError 2] The system cannot find the file specified: 'AI_Employee_Vault/Generated_Images/linkedin_post_1773562359.png'"
+  },
+  {
+    "timestamp": "2026-03-15T09:14:22Z",
+    "action": "instagram_post",
+    "platform": "instagram",
+    "status": "failed",
+    "details": {
+      "content_preview": "The brain inspired the future of AI.\n\nNeural Networks are the technology behind modern artificial in"
+    },
+    "error": "Error during posting: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"textarea[aria-label*=\\\"caption\\\"]\").first\n"
+  },
+  {
+    "timestamp": "2026-03-15T09:15:49Z",
+    "action": "instagram_post",
+    "platform": "instagram",
+    "status": "failed",
+    "details": {
+      "content_preview": "The brain inspired the future of AI.\n\nNeural Networks are the technology behind modern artificial in"
+    },
+    "error": "Error during posting: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"textarea[aria-label*=\\\"caption\\\"]\").first\n"
+  },
+  {
+    "timestamp": "2026-03-15T10:44:51Z",
+    "action": "instagram_post",
+    "platform": "instagram",
+    "status": "failed",
+    "details": {
+      "content_preview": "The brain inspired the future of AI.\n\nNeural Networks are the technology behind modern artificial in"
+    },
+    "error": "Error during posting: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"textarea[aria-label*=\\\"caption\\\"]\").first\n"
+  },
+  {
+    "timestamp": "2026-03-15T11:08:51Z",
+    "action": "instagram_post",
+    "platform": "instagram",
+    "status": "failed",
+    "details": {
+      "content_preview": "The brain inspired the future of AI.\n\nNeural Networks are the technology behind modern artificial in"
+    },
+    "error": "BrowserType.launch_persistent_context: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> C:\\Users\\HP\\AppData\\Local\\ms-playwright\\chromium-1208\\chrome-win64\\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --start-maximized --user-data-dir=D:\\Quarter-4\\hackathon-0\\browser_data\\instagram --remote-debugging-pipe about:blank\n<launched> pid=11972\nCall log:\n  - <launching> C:\\Users\\HP\\AppData\\Local\\ms-playwright\\chromium-1208\\chrome-win64\\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --start-maximized --user-data-dir=D:\\Quarter-4\\hackathon-0\\browser_data\\instagram --remote-debugging-pipe about:blank\n  - <launched> pid=11972\n  - [pid=11972] <gracefully close start>\n  - [pid=11972] <kill>\n  - [pid=11972] <will force kill>\n  - [pid=11972] taskkill stderr: ERROR: The process \"11972\" not found.\n  - [pid=11972] <process did exit: exitCode=21, signal=null>\n  - [pid=11972] starting temporary directories cleanup\n  - [pid=11972] finished temporary directories cleanup\n  - [pid=11972] <gracefully close end>\n"
+  },
+  {
+    "timestamp": "2026-03-15T12:03:08Z",
+    "action": "instagram_post",
+    "platform": "instagram",
+    "status": "failed",
+    "details": {
+      "content_preview": "The brain inspired the future of AI.\n\nNeural Networks are the technology behind modern artificial in"
+    },
+    "error": "Error during posting: Could not find Share button"
+  },
+  {
+    "timestamp": "2026-03-15T12:04:55Z",
+    "action": "instagram_post",
+    "platform": "instagram",
+    "status": "success",
+    "details": {
+      "content_preview": "The brain inspired the future of AI.\n\nNeural Networks are the technology behind modern artificial in"
+    },
+    "error": null
+  }
+]

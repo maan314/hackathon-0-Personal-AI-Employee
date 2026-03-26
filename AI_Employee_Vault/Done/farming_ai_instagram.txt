@@ -1,0 +1,21 @@
+AUTO_POST: true
+PLATFORM: instagram
+TOPIC: AI in Farming
+GENERATE_IMAGE: true
+IMAGE_PROMPT: Modern smart farm with drones flying over crops, AI data visuals, green fields with futuristic technology elements, vibrant and clean design
+SCHEDULE: immediate
+
+--- CORE MESSAGE ---
+
+Farming is getting smarter.
+
+AI is helping grow better crops.
+
+Drones, data, and automation are changing agriculture.
+
+Less guesswork.
+More precision.
+
+The future of farming is intelligent.
+
+#AI #SmartFarming #AgriTech #FutureTech #Innovation

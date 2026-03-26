@@ -1,0 +1,59 @@
+=== AUTO-POST TEMPLATE ===
+
+This is a template showing how to create auto-generated LinkedIn posts.
+
+# OPTION 1: Immediate Post
+AUTO_POST: true
+TOPIC: AI Agents in Software Development
+SCHEDULE: immediate
+
+# OPTION 2: Scheduled Post with Date and Time
+AUTO_POST: true
+TOPIC: The Future of Autonomous Systems
+SCHEDULE: 2026-03-20 14:30
+
+# OPTION 3: Scheduled Post with Separate Date/Time
+AUTO_POST: true
+TOPIC: Building AI Employees
+SCHEDULE_DATE: 2026-03-25
+SCHEDULE_TIME: 10:00
+
+# OPTION 4: Natural Language Date
+AUTO_POST: true
+TOPIC: Machine Learning Best Practices
+POST_DATE: March 30, 2026
+POST_TIME: 3:00 PM
+
+# OPTION 5: With Custom Content
+AUTO_POST: true
+TOPIC: AI-Powered Development Workflows
+SCHEDULE: immediate
+
+--- CORE MESSAGE ---
+
+AI is transforming how we build software.
+
+Instead of writing every line manually, developers are becoming orchestrators.
+
+We design systems. AI handles execution.
+
+This shift is creating a new role: AI Workflow Architect.
+
+The future of development is collaborative intelligence.
+
+---
+
+=== INSTRUCTIONS ===
+
+1. Copy this template
+2. Fill in your TOPIC
+3. Choose a SCHEDULE option (immediate or specific date/time)
+4. Optionally add custom content in CORE MESSAGE section
+5. Drop the file in AI_Employee_Vault/Inbox/
+6. The system will:
+   - Auto-generate engaging LinkedIn content
+   - Add relevant hashtags
+   - Schedule or post immediately
+   - Track and log everything
+
+=== END OF TEMPLATE ===

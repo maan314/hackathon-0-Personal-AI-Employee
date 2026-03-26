@@ -1,0 +1,112 @@
+[
+  {
+    "timestamp": "2026-03-16T09:50:07Z",
+    "source_file": "auto_post_instagram_ai_vs_human_future.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": false,
+    "message": "Could not verify post was published. Check Instagram manually.",
+    "error": "Post verification failed",
+    "content_length": 327
+  },
+  {
+    "timestamp": "2026-03-16T09:53:57Z",
+    "source_file": "auto_post_linkedin_ai_vs_human_future.txt",
+    "source_folder": "Needs_Action",
+    "platform": "linkedin",
+    "success": true,
+    "message": "Post published successfully",
+    "error": null,
+    "content_length": 922
+  },
+  {
+    "timestamp": "2026-03-16T09:58:36Z",
+    "source_file": "auto_post_twitter_ai_vs_human_future.txt",
+    "source_folder": "Needs_Action",
+    "platform": "twitter",
+    "success": true,
+    "message": "Tweet posted successfully",
+    "error": null,
+    "content_length": 318
+  },
+  {
+    "timestamp": "2026-03-16T10:00:14Z",
+    "source_file": "instagram_ai_vs_human_future.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": false,
+    "message": "Instagram requires an image for posts",
+    "error": "Image required",
+    "content_length": 327
+  },
+  {
+    "timestamp": "2026-03-16T10:07:42Z",
+    "source_file": "auto_post_facebook_ai_vs_human_future.txt",
+    "source_folder": "Needs_Action",
+    "platform": "facebook",
+    "success": true,
+    "message": "Post published successfully",
+    "error": null,
+    "content_length": 799
+  },
+  {
+    "timestamp": "2026-03-16T10:11:47Z",
+    "source_file": "auto_post_instagram_ai_neural_network.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": false,
+    "message": "Could not successfully click Share button",
+    "error": "Share button click failed",
+    "content_length": 177
+  },
+  {
+    "timestamp": "2026-03-16T10:14:45Z",
+    "source_file": "auto_post_twitter_ai_vs_human_future.txt",
+    "source_folder": "Needs_Action",
+    "platform": "twitter",
+    "success": false,
+    "message": "Could not successfully click Post button",
+    "error": "Post button click failed",
+    "content_length": 318
+  },
+  {
+    "timestamp": "2026-03-16T10:17:11Z",
+    "source_file": "instagram_ai_neural_network.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": false,
+    "message": "Instagram requires an image for posts",
+    "error": "Image required",
+    "content_length": 177
+  },
+  {
+    "timestamp": "2026-03-16T10:17:41Z",
+    "source_file": "twitter_ai_vs_human_future.txt",
+    "source_folder": "Needs_Action",
+    "platform": "twitter",
+    "success": false,
+    "message": "Could not successfully click Post button",
+    "error": "Post button click failed",
+    "content_length": 318
+  },
+  {
+    "timestamp": "2026-03-16T10:40:31Z",
+    "source_file": "auto_post_instagram_ai_neural_network.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": true,
+    "message": "Post published successfully",
+    "error": null,
+    "content_length": 177
+  },
+  {
+    "timestamp": "2026-03-16T10:43:56Z",
+    "source_file": "auto_post_twitter_ai_vs_human_future.txt",
+    "source_folder": "Needs_Action",
+    "platform": "twitter",
+    "success": false,
+    "message": "Could not successfully click Post button",
+    "error": "Post button click failed",
+    "content_length": 318
+  }
+]

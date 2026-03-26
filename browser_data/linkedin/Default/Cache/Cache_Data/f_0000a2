@@ -1,0 +1,152 @@
+<MPD xmlns="urn:mpeg:dash:schema:mpd:2011" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:mpeg:dash:schema:mpd:2011 http://standards.iso.org/ittf/PubliclyAvailableStandards/MPEG-DASH_schema_files/DASH-MPD.xsd" id="D4D05AQHvb5-e3W_1Zw" profiles="urn:mpeg:dash:profile:isoff-on-demand:2011" type="static" mediaPresentationDuration="PT1M12.266S" minBufferTime="PT1.5S">
+  <Period duration="PT1M12.266S">
+    <AdaptationSet contentType="video" segmentAlignment="true" codecs="avc1.42001e,mp4a.40.2">
+      <Representation id="B4DZyonTWGJUE0-" bandwidth="1012558" width="824" height="720" codecs="avc1.42001e,mp4a.40.2" sar="1:1" frameRate="30/1" mimeType="video/iso.segment" qualityRanking="1">
+        <SegmentList duration="4">
+          <Initialization sourceURL="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-720p-high-bitrate-quality-analysis/B4DZyonTWGJUE0-/1/1772355441465?e=1772964286&amp;v=beta&amp;t=UcTP-45yANK0TGfmqdsXosKNVmDutMup0r7FlywzcFw"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-720p-high-bitrate-quality-analysis/B4DZyonTWGJUE0-/2/1772355441465?e=1772964286&amp;v=beta&amp;t=s7ow0FuCQSUKJlc_GShZEg6alX-dpgG68tHWZ7Py9OM"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-720p-high-bitrate-quality-analysis/B4DZyonTWGJUE0-/3/1772355441465?e=1772964286&amp;v=beta&amp;t=4SWvTBYunMWkwbrD3ju_h5LoGrQjWCSdWzlJYPDToSU"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-720p-high-bitrate-quality-analysis/B4DZyonTWGJUE0-/4/1772355441465?e=1772964286&amp;v=beta&amp;t=9RoQzWGv57oKjhGsa4gpev39O-LB0_8pQoRMgDmW9XI"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-720p-high-bitrate-quality-analysis/B4DZyonTWGJUE0-/5/1772355441465?e=1772964286&amp;v=beta&amp;t=LcUEkvxe4UjVpd27IOij6fqBjtk3btcHLHWCIETOFoo"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-720p-high-bitrate-quality-analysis/B4DZyonTWGJUE0-/6/1772355441465?e=1772964286&amp;v=beta&amp;t=siEgW4Nj60BjqZBMw_FHHaeclSvTesBPqapav7tkG-g"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-720p-high-bitrate-quality-analysis/B4DZyonTWGJUE0-/7/1772355441465?e=1772964286&amp;v=beta&amp;t=M_F8ck8zghUB4QSNB9IXeKyJXwad2el5kqqzD-uEBr8"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-720p-high-bitrate-quality-analysis/B4DZyonTWGJUE0-/8/1772355441465?e=1772964286&amp;v=beta&amp;t=Z-tmBzaL7Kn6Zdfrs_iw3eAr1sHAdp3bEBWcE_-B3ic"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-720p-high-bitrate-quality-analysis/B4DZyonTWGJUE0-/9/1772355441465?e=1772964286&amp;v=beta&amp;t=EUkuM3lSDzwvL4mBmMuO9lYlAsEbGBgfj78rBufb7GY"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-720p-high-bitrate-quality-analysis/B4DZyonTWGJUE0-/10/1772355441465?e=1772964286&amp;v=beta&amp;t=7QQwCn4wPxF-51_ZGVKsBvEfkOIfxCIFmqUZbwsLR6Y"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-720p-high-bitrate-quality-analysis/B4DZyonTWGJUE0-/11/1772355441465?e=1772964286&amp;v=beta&amp;t=A9j50dtZfSYmbjUv9dsB-e6ULMhq1vbCA6z03Yd9Whw"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-720p-high-bitrate-quality-analysis/B4DZyonTWGJUE0-/12/1772355441465?e=1772964286&amp;v=beta&amp;t=sah9qOWWB_m3jPV8nsHarcx1XGH0w2tHvAysCTDYRfI"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-720p-high-bitrate-quality-analysis/B4DZyonTWGJUE0-/13/1772355441465?e=1772964286&amp;v=beta&amp;t=5YxFSgF3aLzTKrCpbxa-vCSQhbBFIPYMchcHLN2SXRY"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-720p-high-bitrate-quality-analysis/B4DZyonTWGJUE0-/14/1772355441465?e=1772964286&amp;v=beta&amp;t=gcZCBWzRqoM0O_XhnC4dScRPUoHaw3r9fDCrEoQkw6c"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-720p-high-bitrate-quality-analysis/B4DZyonTWGJUE0-/15/1772355441465?e=1772964286&amp;v=beta&amp;t=GL9nRqfNTxWmZEFMHi8bQtfMBD4TcPDSRUSZG9ejg18"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-720p-high-bitrate-quality-analysis/B4DZyonTWGJUE0-/16/1772355441465?e=1772964286&amp;v=beta&amp;t=pljCow7ZpRGEUOUVKlm9bbENerNdAlMozx5k-fbNM9M"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-720p-high-bitrate-quality-analysis/B4DZyonTWGJUE0-/17/1772355441465?e=1772964286&amp;v=beta&amp;t=rs7iFX34v5N8tSSISMWPnlcVmh_RZrM9MyqGg2kmRTM"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-720p-high-bitrate-quality-analysis/B4DZyonTWGJUE0-/18/1772355441465?e=1772964286&amp;v=beta&amp;t=qC1VlVEFmJM5SewFVFMbz4N_AxHPW4WsYVLZAGHkg9k"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-720p-high-bitrate-quality-analysis/B4DZyonTWGJUE0-/19/1772355441465?e=1772964286&amp;v=beta&amp;t=iJ1Wcek1VBR-1iGo1i86noBYAawCg1aLvoA8UY78wWc"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-720p-high-bitrate-quality-analysis/B4DZyonTWGJUE0-/20/1772355441465?e=1772964286&amp;v=beta&amp;t=zQHqJCSjegv5tz-Ipx-2JuqI8hJYBCwAo2aUKDkRgiQ"/>
+        </SegmentList>
+      </Representation>
+      <Representation id="B4DZyonTWGJUD4-" bandwidth="780329" width="824" height="720" codecs="avc1.42001e,mp4a.40.2" sar="1:1" frameRate="30/1" mimeType="video/iso.segment" qualityRanking="2">
+        <SegmentList duration="4">
+          <Initialization sourceURL="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-720p-quality-analysis/B4DZyonTWGJUD4-/1/1772355420168?e=1772964286&amp;v=beta&amp;t=eNCKXNv8NPvNEUswSUZ2uym7HyoxezsBaq60GfexRfc"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-720p-quality-analysis/B4DZyonTWGJUD4-/2/1772355420168?e=1772964286&amp;v=beta&amp;t=MVwx8kUeVhczu_u-t1Wi0cbHvawXnh-hPGclqfhlJ6w"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-720p-quality-analysis/B4DZyonTWGJUD4-/3/1772355420168?e=1772964286&amp;v=beta&amp;t=5DtH_jWBiT1fAv9i4KcrIT2Qh62_2bJEuP1BJal2NCI"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-720p-quality-analysis/B4DZyonTWGJUD4-/4/1772355420168?e=1772964286&amp;v=beta&amp;t=7REHCw88pDG58xPJw0nzmeIjBrQBzFYGo4yIB8HK_bU"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-720p-quality-analysis/B4DZyonTWGJUD4-/5/1772355420168?e=1772964286&amp;v=beta&amp;t=AaufCDXI-XgQfjJyJEOMSXXz0y9FpjmWI66TboCA8Sc"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-720p-quality-analysis/B4DZyonTWGJUD4-/6/1772355420168?e=1772964286&amp;v=beta&amp;t=LpAFW8aK-tKgJWwA4KIku6nxlKqdblaBML5fa0XkVSM"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-720p-quality-analysis/B4DZyonTWGJUD4-/7/1772355420168?e=1772964286&amp;v=beta&amp;t=pkEc71M66a8wzHPoam06r6SQ0Znbanjjn2dYQz0Pk9k"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-720p-quality-analysis/B4DZyonTWGJUD4-/8/1772355420168?e=1772964286&amp;v=beta&amp;t=JhVVeyboypbE-FQ7vMx_GGy8ztJS0CDUUxFt-iG3w4I"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-720p-quality-analysis/B4DZyonTWGJUD4-/9/1772355420168?e=1772964286&amp;v=beta&amp;t=D4aOy8Fhh6fAb7gNKd5EgIcItDrf9tZzg1MJw8lNVOQ"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-720p-quality-analysis/B4DZyonTWGJUD4-/10/1772355420168?e=1772964286&amp;v=beta&amp;t=KzIRQSJ6DZNuCS7L0UMiVZUUS78StQZp6qLgaWqbO3g"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-720p-quality-analysis/B4DZyonTWGJUD4-/11/1772355420168?e=1772964286&amp;v=beta&amp;t=p-gFwRzJi_ZWT67yDZNRvtidYnWe8Of3wJpHaT0qUok"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-720p-quality-analysis/B4DZyonTWGJUD4-/12/1772355420168?e=1772964286&amp;v=beta&amp;t=DV25f2BqZPIyZiaFkh4tYf3ap1B5lhl_eXMr0qpSUUU"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-720p-quality-analysis/B4DZyonTWGJUD4-/13/1772355420168?e=1772964286&amp;v=beta&amp;t=9qkdNAUHE1QGrS0udrXrGffMfXGTXlyIjQJCcfOURwM"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-720p-quality-analysis/B4DZyonTWGJUD4-/14/1772355420168?e=1772964286&amp;v=beta&amp;t=0yA3aZzUpCLzOQtu5TK8ujagMI4gv-ZdSM8R_9YnfKY"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-720p-quality-analysis/B4DZyonTWGJUD4-/15/1772355420168?e=1772964286&amp;v=beta&amp;t=OnIKOzmNec8RznpTubbsojbaIb8UE29NBmslbhuxVlI"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-720p-quality-analysis/B4DZyonTWGJUD4-/16/1772355420168?e=1772964286&amp;v=beta&amp;t=iKf-WNH1f5bsoGiWAxzu0c3xlUuA3JLMlyW4vePygyk"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-720p-quality-analysis/B4DZyonTWGJUD4-/17/1772355420168?e=1772964286&amp;v=beta&amp;t=12YEi5h7-uo4JRjjcK3klCUWZ5SKqH7EyIEmZpO7HmM"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-720p-quality-analysis/B4DZyonTWGJUD4-/18/1772355420168?e=1772964286&amp;v=beta&amp;t=OVncLMi6QBIqxEAhd3BD3WQ7ADe3mpGXrt-8vau9K7Y"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-720p-quality-analysis/B4DZyonTWGJUD4-/19/1772355420168?e=1772964286&amp;v=beta&amp;t=qMRnRnSTAWex_vGd2o8QNfbbEVluWdVFCfPqj2UC-0c"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-720p-quality-analysis/B4DZyonTWGJUD4-/20/1772355420168?e=1772964286&amp;v=beta&amp;t=8Io1lwLu54Z8_qaZ12cWsj9Ej2210XyXfhajivmkdww"/>
+        </SegmentList>
+      </Representation>
+      <Representation id="B4DZyonTWGJUD8-" bandwidth="500789" width="618" height="540" codecs="avc1.42001e,mp4a.40.2" sar="1:1" frameRate="30/1" mimeType="video/iso.segment" qualityRanking="3">
+        <SegmentList duration="4">
+          <Initialization sourceURL="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-540p-quality-analysis/B4DZyonTWGJUD8-/1/1772355419896?e=1772964286&amp;v=beta&amp;t=Utnek_dtZ2BLdGAb5rIOaFoQN0kwuVz36okkpm2rcUI"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-540p-quality-analysis/B4DZyonTWGJUD8-/2/1772355419896?e=1772964286&amp;v=beta&amp;t=1XBfTjjfRNmyhyk3pQj-97Cbcf8x0m1lCAs9LqMhadM"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-540p-quality-analysis/B4DZyonTWGJUD8-/3/1772355419896?e=1772964286&amp;v=beta&amp;t=McG4EyjOtzNgp523OJI_G1389Zr_BHaT8uowQ86hNks"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-540p-quality-analysis/B4DZyonTWGJUD8-/4/1772355419896?e=1772964286&amp;v=beta&amp;t=272LHnlDP50aQe800idagcEP4ASoWYJHiL77QrYIcxg"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-540p-quality-analysis/B4DZyonTWGJUD8-/5/1772355419896?e=1772964286&amp;v=beta&amp;t=-Qb97UN6rZXXUo2v27sLNIDdTJdfrHhQGm24ZPxS7P0"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-540p-quality-analysis/B4DZyonTWGJUD8-/6/1772355419896?e=1772964286&amp;v=beta&amp;t=HSqJSNgT0-Mdk8dzIFob7CBczObmPCLCBPt75jd9K2E"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-540p-quality-analysis/B4DZyonTWGJUD8-/7/1772355419896?e=1772964286&amp;v=beta&amp;t=hjghmLSwXkUL_YVe-Kocs2JeDCDENa6jLawAGzOCxaE"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-540p-quality-analysis/B4DZyonTWGJUD8-/8/1772355419896?e=1772964286&amp;v=beta&amp;t=um6MQ8t93ledtPopRSM781UEUEUywMe7fI6ztG0IxSw"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-540p-quality-analysis/B4DZyonTWGJUD8-/9/1772355419896?e=1772964286&amp;v=beta&amp;t=zWPP4VxotKCKsHIIkK1o03ciaprW1sehc7Z2uJ3QxN0"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-540p-quality-analysis/B4DZyonTWGJUD8-/10/1772355419896?e=1772964286&amp;v=beta&amp;t=kvLq75idoZIU1ApJqPWZ9D4wp-OY2AmIJuYTXlrVaWc"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-540p-quality-analysis/B4DZyonTWGJUD8-/11/1772355419896?e=1772964286&amp;v=beta&amp;t=keXU0o4f4E7VJHhU9GgzoKVVu4iAMbjyHUmzNPSJBuE"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-540p-quality-analysis/B4DZyonTWGJUD8-/12/1772355419896?e=1772964286&amp;v=beta&amp;t=_5ciSZbfrZKdlcAbwQ0NfE_Il1psGqS7f5I_Yr21isc"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-540p-quality-analysis/B4DZyonTWGJUD8-/13/1772355419896?e=1772964286&amp;v=beta&amp;t=My3R4NJUU7TrTpiZxjaghOUJtxE3cLMBQW-M4q1xqo4"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-540p-quality-analysis/B4DZyonTWGJUD8-/14/1772355419896?e=1772964286&amp;v=beta&amp;t=eUlUg1lqGNF7_X3eJ8dSOv28nFY_ecVcZkp0_-HwnO4"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-540p-quality-analysis/B4DZyonTWGJUD8-/15/1772355419896?e=1772964286&amp;v=beta&amp;t=NigGPVy2Jt3Rp_OXPJat2awQVsYKk0sU05WyNxB1raI"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-540p-quality-analysis/B4DZyonTWGJUD8-/16/1772355419896?e=1772964286&amp;v=beta&amp;t=Y2QWWc0n6Gq6ct6lOUI65Cb3do6cinG7wMNy2X7UnpM"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-540p-quality-analysis/B4DZyonTWGJUD8-/17/1772355419896?e=1772964286&amp;v=beta&amp;t=hFE4gV3hLMxqJww79fNi6SJBkY_NDUDmIsCH-8dKg8g"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-540p-quality-analysis/B4DZyonTWGJUD8-/18/1772355419896?e=1772964286&amp;v=beta&amp;t=MzRp_Wbq4SeiGwFgtuYeNqMwBXI98_pWAN8jT4PCdNs"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-540p-quality-analysis/B4DZyonTWGJUD8-/19/1772355419896?e=1772964286&amp;v=beta&amp;t=DOZW-FFhbDAfT6MVyJi2R_CnaxYS-T1q-4L_tV4FHVQ"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-540p-quality-analysis/B4DZyonTWGJUD8-/20/1772355419896?e=1772964286&amp;v=beta&amp;t=f87ZrlzsyGEx4HHzAgfdyMEIaLLzGFmFEBEzdDBI-i4"/>
+        </SegmentList>
+      </Representation>
+      <Representation id="B4DZyonTWGJUEA-" bandwidth="425519" width="548" height="480" codecs="avc1.42001e,mp4a.40.2" sar="1:1" frameRate="30/1" mimeType="video/iso.segment" qualityRanking="4">
+        <SegmentList duration="4">
+          <Initialization sourceURL="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-480p-quality-analysis/B4DZyonTWGJUEA-/1/1772355421150?e=1772964286&amp;v=beta&amp;t=oMLJ65b4eliAQUZ5NI0FQ92wFXgmzFWWQn0fK6ge40U"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-480p-quality-analysis/B4DZyonTWGJUEA-/2/1772355421150?e=1772964286&amp;v=beta&amp;t=msoWixN8u9wpsP854LSffk38xHr5vGuR6ErMfB79oVk"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-480p-quality-analysis/B4DZyonTWGJUEA-/3/1772355421150?e=1772964286&amp;v=beta&amp;t=58dPscIPH8bj2Sk5nOoWLECz8Y7PME1YvqEXox1NLKo"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-480p-quality-analysis/B4DZyonTWGJUEA-/4/1772355421150?e=1772964286&amp;v=beta&amp;t=Ea_99AfB8cXCvPDr8LrtIUSkXwA5I4JX6C7zixMgkHM"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-480p-quality-analysis/B4DZyonTWGJUEA-/5/1772355421150?e=1772964286&amp;v=beta&amp;t=_uL1ylAnB5TteSQH4HTrFlb-k1xMnOe-JT5OSX9NRME"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-480p-quality-analysis/B4DZyonTWGJUEA-/6/1772355421150?e=1772964286&amp;v=beta&amp;t=FQS7AHrYJbj3ZbDfpur4UKv9_hWfvu2Vl7yxP393Po8"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-480p-quality-analysis/B4DZyonTWGJUEA-/7/1772355421150?e=1772964286&amp;v=beta&amp;t=Gxv4TEXtJOdpnFNG8kIsPdVzyxZ1Ah9aNLxVlFAFKQM"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-480p-quality-analysis/B4DZyonTWGJUEA-/8/1772355421150?e=1772964286&amp;v=beta&amp;t=6UIVK7nzWSpRbXANoi9g8u5CRaWi-Uom8-TwmP7oTxw"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-480p-quality-analysis/B4DZyonTWGJUEA-/9/1772355421150?e=1772964286&amp;v=beta&amp;t=A5ROut5rjvYjFPumpLUF5LqT7ASsF7Kt1Ss5SXVmYv4"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-480p-quality-analysis/B4DZyonTWGJUEA-/10/1772355421150?e=1772964286&amp;v=beta&amp;t=kfzbY0tlsys6OyL7IiBp-es0FXEl3AzG9c8GOddlr1Q"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-480p-quality-analysis/B4DZyonTWGJUEA-/11/1772355421150?e=1772964286&amp;v=beta&amp;t=ormtSpZRXRTtUi0vC5NXbm8L_r0JXA-e7NFFTf6TaQg"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-480p-quality-analysis/B4DZyonTWGJUEA-/12/1772355421150?e=1772964286&amp;v=beta&amp;t=Qd_0RIpsE6GP4W6plirpy2ZM-N5s7xAaueblrBiUGjM"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-480p-quality-analysis/B4DZyonTWGJUEA-/13/1772355421150?e=1772964286&amp;v=beta&amp;t=v89gC1UQ557EBfo2Z0sodn5jAK5yLunPGPXxTF4T1H4"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-480p-quality-analysis/B4DZyonTWGJUEA-/14/1772355421150?e=1772964286&amp;v=beta&amp;t=Vk8oJrLRwy2X10oE8jANuT2e5c5jCWBEXW-sPmLB3nI"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-480p-quality-analysis/B4DZyonTWGJUEA-/15/1772355421150?e=1772964286&amp;v=beta&amp;t=fbPdyvqEbge6vAQM-F6M5qQRpccwjYsWWreyr7gIwM4"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-480p-quality-analysis/B4DZyonTWGJUEA-/16/1772355421150?e=1772964286&amp;v=beta&amp;t=HVu41n7HiUcbBo6TxspdkrLHFDHvGXoRGpMtXNdmQD0"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-480p-quality-analysis/B4DZyonTWGJUEA-/17/1772355421150?e=1772964286&amp;v=beta&amp;t=gH3Mdcrm1VY3IeZfdzKIu2MtR9wz_TesPfUTAYhuCHM"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-480p-quality-analysis/B4DZyonTWGJUEA-/18/1772355421150?e=1772964286&amp;v=beta&amp;t=CTD6O8rboLepB5MXsnIsWCY-_dHe-8noPPNvg3CUyUQ"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-480p-quality-analysis/B4DZyonTWGJUEA-/19/1772355421150?e=1772964286&amp;v=beta&amp;t=U-BsV6Mq8CAGalt2TpQJZPqO2fUTVKLrdaloxSCAJe4"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-480p-quality-analysis/B4DZyonTWGJUEA-/20/1772355421150?e=1772964286&amp;v=beta&amp;t=V-gQjE-m0Go8YZP-WftOtTioELO6kfPMTnPsN3DSdHg"/>
+        </SegmentList>
+      </Representation>
+      <Representation id="B4DZyonTWGJUEI-" bandwidth="306089" width="412" height="360" codecs="avc1.42001e,mp4a.40.2" sar="1:1" frameRate="30/1" mimeType="video/iso.segment" qualityRanking="5">
+        <SegmentList duration="4">
+          <Initialization sourceURL="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-360p-quality-analysis/B4DZyonTWGJUEI-/1/1772355420225?e=1772964286&amp;v=beta&amp;t=tQdqRByRdnk7lEhdZCCi7tVULzrHSWnhDU8wT3y5puA"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-360p-quality-analysis/B4DZyonTWGJUEI-/2/1772355420225?e=1772964286&amp;v=beta&amp;t=iSoyrocC0uNpdpLvg8EAoqH5OSYuKaAcoEM2yRwiQhU"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-360p-quality-analysis/B4DZyonTWGJUEI-/3/1772355420225?e=1772964286&amp;v=beta&amp;t=lToZBfVQVYRn2GwFK7gomFRcL38Ng74GbIyA1vwJRDo"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-360p-quality-analysis/B4DZyonTWGJUEI-/4/1772355420225?e=1772964286&amp;v=beta&amp;t=uw0aOJBF2A-PeHxIMYxcqFBtSXh9uhehp1C860GEz2U"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-360p-quality-analysis/B4DZyonTWGJUEI-/5/1772355420225?e=1772964286&amp;v=beta&amp;t=_xR_FNmBFJlV4l3IGkTeLebK6Tjasz8QqUgxpmfS8Y0"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-360p-quality-analysis/B4DZyonTWGJUEI-/6/1772355420225?e=1772964286&amp;v=beta&amp;t=j6MhpdKuesfRHJDP3bldfQu6cSsCWVP_gQKUIbO_TGM"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-360p-quality-analysis/B4DZyonTWGJUEI-/7/1772355420225?e=1772964286&amp;v=beta&amp;t=0KaxUHX2EatnUxfFxC3UqU3LeousZ7BE_7lON841wRw"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-360p-quality-analysis/B4DZyonTWGJUEI-/8/1772355420225?e=1772964286&amp;v=beta&amp;t=eHQ3dKhiG3Nb1uSCzy0hapiIMYCHbOL1fx3BEl5yp58"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-360p-quality-analysis/B4DZyonTWGJUEI-/9/1772355420225?e=1772964286&amp;v=beta&amp;t=aJj3EQF5NDRRObEKnuHwQvgRLa4sNgD9eJ_FiSkzVqs"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-360p-quality-analysis/B4DZyonTWGJUEI-/10/1772355420225?e=1772964286&amp;v=beta&amp;t=c--R3H0TpAAqLsbkvJWDc3cjo6E9qfhJFMFMWla-9lk"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-360p-quality-analysis/B4DZyonTWGJUEI-/11/1772355420225?e=1772964286&amp;v=beta&amp;t=ZDRNwZUQCX38NHtZUkb-kpAhNKZqlFlpG_7J6cHUq4s"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-360p-quality-analysis/B4DZyonTWGJUEI-/12/1772355420225?e=1772964286&amp;v=beta&amp;t=a03Emd1-IKBFg-_vehfHyaDeyYatMOOyDuXdhHWFQs0"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-360p-quality-analysis/B4DZyonTWGJUEI-/13/1772355420225?e=1772964286&amp;v=beta&amp;t=7wtcZLWeGOPeYx8twykPkmGN8H2oMEeuFSCJMCFHM14"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-360p-quality-analysis/B4DZyonTWGJUEI-/14/1772355420225?e=1772964286&amp;v=beta&amp;t=MqwOXCvk46GkorDmEEYkp3nWiqA5e5lbyIdGUpIVzqE"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-360p-quality-analysis/B4DZyonTWGJUEI-/15/1772355420225?e=1772964286&amp;v=beta&amp;t=gsUihSGVoYAee5XgJOsgGdUC-X4RR_hI9HPK-PzYK-I"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-360p-quality-analysis/B4DZyonTWGJUEI-/16/1772355420225?e=1772964286&amp;v=beta&amp;t=a7cVA5_QwaTGQgpVOJBkaA0mYQOjJU1MxPAnpwZPfPs"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-360p-quality-analysis/B4DZyonTWGJUEI-/17/1772355420225?e=1772964286&amp;v=beta&amp;t=KNo2H-Pqn4zrZYCcKA0OGNU--CiE-a97O_WdYE4eSTk"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-360p-quality-analysis/B4DZyonTWGJUEI-/18/1772355420225?e=1772964286&amp;v=beta&amp;t=wLGRwPSNtQLijKS4-M97PxwxTJCrahPDJQ-VtBzqPrQ"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-360p-quality-analysis/B4DZyonTWGJUEI-/19/1772355420225?e=1772964286&amp;v=beta&amp;t=48oCGaApT6ux-mYzLLiTmh7mLSAGRNuAOzRFEK6uSn4"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-360p-quality-analysis/B4DZyonTWGJUEI-/20/1772355420225?e=1772964286&amp;v=beta&amp;t=QjJI0Lryn_4GaFqAuIZV6N0qBQqqx7Hl2M0vN7JkqA8"/>
+        </SegmentList>
+      </Representation>
+    </AdaptationSet>
+    <AdaptationSet contentType="video" segmentAlignment="true" codecs="av01.0.04M.10,mp4a.40.2">
+      <Representation id="B4DZyonTWGJUEQ-" bandwidth="1184218" width="824" height="720" codecs="av01.0.04M.10,mp4a.40.2" sar="1:1" frameRate="30/1" mimeType="video/iso.segment" qualityRanking="0">
+        <SegmentList duration="4">
+          <Initialization sourceURL="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-av1-720p-quality-analysis/B4DZyonTWGJUEQ-/1/1772355431117?e=1772964286&amp;v=beta&amp;t=E6QV5Clr4-w2gwPbQbBwSZzs8IqI4qZBzhcp6AB2T_k"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-av1-720p-quality-analysis/B4DZyonTWGJUEQ-/2/1772355431117?e=1772964286&amp;v=beta&amp;t=_mZV_sZk76V4OrVfOo7mnlkHyE62F7cjXR7wBoNszy8"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-av1-720p-quality-analysis/B4DZyonTWGJUEQ-/3/1772355431117?e=1772964286&amp;v=beta&amp;t=2cFlzGl7rbGk154AwL3MW0rErsPhkzxDmC_W4ahv0bs"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-av1-720p-quality-analysis/B4DZyonTWGJUEQ-/4/1772355431117?e=1772964286&amp;v=beta&amp;t=TDxf-rVUIEUNv24KReJpzcwTrKiD1YEzBBvrVgF23uM"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-av1-720p-quality-analysis/B4DZyonTWGJUEQ-/5/1772355431117?e=1772964286&amp;v=beta&amp;t=myreqwMjz-1NxweOl7jEqr4PTWn-Yav8ZfjMMs8y-q8"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-av1-720p-quality-analysis/B4DZyonTWGJUEQ-/6/1772355431117?e=1772964286&amp;v=beta&amp;t=z8DF4noEZW9h7DC1cGmyLNSTfrzM0XvfmBh3PGCpDDw"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-av1-720p-quality-analysis/B4DZyonTWGJUEQ-/7/1772355431117?e=1772964286&amp;v=beta&amp;t=dDpUeK-Z02dfTQHbKlFKAwZGcvLbEAF6wNk_07Ley3Q"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-av1-720p-quality-analysis/B4DZyonTWGJUEQ-/8/1772355431117?e=1772964286&amp;v=beta&amp;t=HGwTSDyuj5xGXPj7sip1cBAU457hOfoj2RwTs0INGWg"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-av1-720p-quality-analysis/B4DZyonTWGJUEQ-/9/1772355431117?e=1772964286&amp;v=beta&amp;t=U01JlukQrQZYdcEEr40XNgC-4ZucEqIDCFmWM-ZQPYA"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-av1-720p-quality-analysis/B4DZyonTWGJUEQ-/10/1772355431117?e=1772964286&amp;v=beta&amp;t=Kj7zR9SG9T_y-eYagtrtEPPERdPCFEsGbAgwXUG4uic"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-av1-720p-quality-analysis/B4DZyonTWGJUEQ-/11/1772355431117?e=1772964286&amp;v=beta&amp;t=PO0xypsTiU693S3vW0exjzpnN-fsoX87KAFWJWvybJk"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-av1-720p-quality-analysis/B4DZyonTWGJUEQ-/12/1772355431117?e=1772964286&amp;v=beta&amp;t=BDuRWn3ySLvwHXKZUsUUkJSWnw84PAyNh7VpkBqTWro"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-av1-720p-quality-analysis/B4DZyonTWGJUEQ-/13/1772355431117?e=1772964286&amp;v=beta&amp;t=LWqlGH8zVVScg3b9CTdGEzO6WTH3r12fqJXALRoxO3g"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-av1-720p-quality-analysis/B4DZyonTWGJUEQ-/14/1772355431117?e=1772964286&amp;v=beta&amp;t=j_Zkzmg65Uwn7ewPZiClN4LP6tUiLtAHmA2MGL2L2pA"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-av1-720p-quality-analysis/B4DZyonTWGJUEQ-/15/1772355431117?e=1772964286&amp;v=beta&amp;t=a4ooC22Hzls93Z_EkSuxZye3KFj3au59jE9LoPdGaGI"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-av1-720p-quality-analysis/B4DZyonTWGJUEQ-/16/1772355431117?e=1772964286&amp;v=beta&amp;t=3SD21dQVPAlU2GxI4K7WpvPTtdFlM7MRmrtedbkVD-c"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-av1-720p-quality-analysis/B4DZyonTWGJUEQ-/17/1772355431117?e=1772964286&amp;v=beta&amp;t=VIqzCeNbai777wWsMwcMh0_rKfcWWvtMEXnNR9ByROQ"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-av1-720p-quality-analysis/B4DZyonTWGJUEQ-/18/1772355431117?e=1772964286&amp;v=beta&amp;t=S4_oC8ifXtPwYaAQbkjqNd-5_i9nGhVdZfn2RGdf-mY"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-av1-720p-quality-analysis/B4DZyonTWGJUEQ-/19/1772355431117?e=1772964286&amp;v=beta&amp;t=ZOj6uPzG-4joXHL1_dyM66yWkoWF1_RuxQAKsoNHI5I"/>
+          <SegmentURL media="https://dms.licdn.com/playlist/vid/v2/D4D05AQHvb5-e3W_1Zw/hls-av1-720p-quality-analysis/B4DZyonTWGJUEQ-/20/1772355431117?e=1772964286&amp;v=beta&amp;t=_yTYH6u3uWJoobbpu_t3Geq-w-0LAAPC4nfQLbbrGWU"/>
+        </SegmentList>
+      </Representation>
+    </AdaptationSet>
+  </Period>
+</MPD>

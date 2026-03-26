@@ -1,0 +1,56 @@
+[2026-03-15 09:04:36] Vault Watcher started
+[2026-03-15 09:04:36] Monitoring: AI_Employee_Vault\Inbox
+[2026-03-15 09:04:36] Check interval: 15 seconds
+[2026-03-15 09:04:36] Press Ctrl+C to stop
+[2026-03-15 09:07:12] Vault Watcher started
+[2026-03-15 09:07:12] Monitoring: AI_Employee_Vault\Inbox
+[2026-03-15 09:07:12] Check interval: 15 seconds
+[2026-03-15 09:07:12] Press Ctrl+C to stop
+[2026-03-15 09:11:08] Vault Watcher started
+[2026-03-15 09:11:08] Monitoring: AI_Employee_Vault\Inbox
+[2026-03-15 09:11:08] Check interval: 15 seconds
+[2026-03-15 09:11:08] Press Ctrl+C to stop
+[2026-03-15 09:11:08] New file detected: instagram_ai_neural_network.txt
+[2026-03-15 09:11:08] Processing instagram_ai_neural_network.txt
+[2026-03-15 09:11:08] Detected Instagram post: instagram_ai_neural_network.txt
+[2026-03-15 09:11:08] ERROR: No image found for Instagram post
+[2026-03-15 09:11:23] New file detected: instagram_ai_neural_network.txt
+[2026-03-15 09:11:23] Processing instagram_ai_neural_network.txt
+[2026-03-15 09:11:23] Detected Instagram post: instagram_ai_neural_network.txt
+[2026-03-15 09:11:23] ERROR: No image found for Instagram post
+[2026-03-15 09:11:38] New file detected: instagram_ai_neural_network.txt
+[2026-03-15 09:11:38] Processing instagram_ai_neural_network.txt
+[2026-03-15 09:11:38] Detected Instagram post: instagram_ai_neural_network.txt
+[2026-03-15 09:11:38] ERROR: No image found for Instagram post
+[2026-03-15 09:11:53] New file detected: instagram_ai_neural_network.txt
+[2026-03-15 09:11:53] Processing instagram_ai_neural_network.txt
+[2026-03-15 09:11:53] Detected Instagram post: instagram_ai_neural_network.txt
+[2026-03-15 09:11:53] ERROR: No image found for Instagram post
+[2026-03-15 09:12:08] New file detected: instagram_ai_neural_network.txt
+[2026-03-15 09:12:08] Processing instagram_ai_neural_network.txt
+[2026-03-15 09:12:08] Detected Instagram post: instagram_ai_neural_network.txt
+[2026-03-15 09:12:08] ERROR: No image found for Instagram post
+[2026-03-15 09:12:23] New file detected: instagram_ai_neural_network.txt
+[2026-03-15 09:12:23] Processing instagram_ai_neural_network.txt
+[2026-03-15 09:12:23] Detected Instagram post: instagram_ai_neural_network.txt
+[2026-03-15 09:12:23] ERROR: No image found for Instagram post
+[2026-03-15 09:12:38] New file detected: instagram_ai_neural_network.txt
+[2026-03-15 09:12:38] Processing instagram_ai_neural_network.txt
+[2026-03-15 09:12:38] Detected Instagram post: instagram_ai_neural_network.txt
+[2026-03-15 09:12:38] ERROR: No image found for Instagram post
+[2026-03-15 09:12:53] New file detected: instagram_ai_neural_network.txt
+[2026-03-15 09:12:53] Processing instagram_ai_neural_network.txt
+[2026-03-15 09:12:53] Detected Instagram post: instagram_ai_neural_network.txt
+[2026-03-15 09:12:53] Posting to Instagram with image: D:\Quarter-4\hackathon-0\AI_Employee_Vault\Generated_Images\instagram_neural_networks.png
+[2026-03-15 09:14:25] ERROR: Instagram post failed - Error during posting: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("textarea[aria-label*=\"caption\"]").first
+
+[2026-03-15 09:14:40] New file detected: instagram_ai_neural_network.txt
+[2026-03-15 09:14:40] Processing instagram_ai_neural_network.txt
+[2026-03-15 09:14:40] Detected Instagram post: instagram_ai_neural_network.txt
+[2026-03-15 09:14:40] Posting to Instagram with image: D:\Quarter-4\hackathon-0\AI_Employee_Vault\Generated_Images\instagram_neural_networks.png
+[2026-03-15 09:15:51] ERROR: Instagram post failed - Error during posting: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("textarea[aria-label*=\"caption\"]").first
+

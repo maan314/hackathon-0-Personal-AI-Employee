@@ -1,0 +1,28 @@
+AUTO_POST: true
+PLATFORM: linkedin
+TOPIC: AI and the Future of Frontend Jobs
+GENERATE_IMAGE: true
+IMAGE_PROMPT: Modern frontend developer working with AI assistant on UI design, futuristic interface, code and design elements, blue and purple tech theme
+SCHEDULE: immediate
+
+--- CORE MESSAGE ---
+
+AI is changing frontend development.
+
+Not replacing it.
+
+Enhancing it.
+
+Developers can now build faster, design smarter, and automate repetitive work.
+
+The role is evolving:
+
+Less manual coding.  
+More system design.  
+More AI integration.  
+
+Frontend developers who adapt will not be replaced.
+
+They will be more powerful.
+
+#ArtificialIntelligence #FrontendDevelopment #FutureOfWork #WebDevelopment

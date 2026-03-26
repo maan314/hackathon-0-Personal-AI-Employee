@@ -1,0 +1,928 @@
+[
+  {
+    "timestamp": "2026-03-15T05:28:37Z",
+    "source_file": "auto_post_test_auto_post.txt",
+    "source_folder": "Needs_Action",
+    "success": true,
+    "message": "Post published successfully",
+    "error": null,
+    "content_length": 1037
+  },
+  {
+    "timestamp": "2026-03-15T05:56:49Z",
+    "source_file": "auto_post_test_auto_post_with_image.txt",
+    "source_folder": "Needs_Action",
+    "success": false,
+    "message": "Error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"div[role=\\\"textbox\\\"]\").first\n",
+    "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"div[role=\\\"textbox\\\"]\").first\n",
+    "content_length": 1037
+  },
+  {
+    "timestamp": "2026-03-15T06:05:20Z",
+    "source_file": "auto_post_test_auto_post_with_image.txt",
+    "source_folder": "Needs_Action",
+    "success": true,
+    "message": "Post published successfully",
+    "error": null,
+    "content_length": 1037
+  },
+  {
+    "timestamp": "2026-03-15T06:33:27Z",
+    "source_file": "auto_post_neural_network_and_ai_2026.txt",
+    "source_folder": "Needs_Action",
+    "success": true,
+    "message": "Post published successfully",
+    "error": null,
+    "content_length": 1091
+  },
+  {
+    "timestamp": "2026-03-15T07:16:29Z",
+    "source_file": "auto_post_example_facebook_post.txt",
+    "source_folder": "Needs_Action",
+    "platform": "linkedin",
+    "success": false,
+    "message": "Error: name 'BROWSER_DATA_DIR' is not defined",
+    "error": "name 'BROWSER_DATA_DIR' is not defined",
+    "content_length": 604
+  },
+  {
+    "timestamp": "2026-03-15T07:16:59Z",
+    "source_file": "auto_post_example_instagram_post.txt",
+    "source_folder": "Needs_Action",
+    "platform": "linkedin",
+    "success": false,
+    "message": "Error: name 'BROWSER_DATA_DIR' is not defined",
+    "error": "name 'BROWSER_DATA_DIR' is not defined",
+    "content_length": 519
+  },
+  {
+    "timestamp": "2026-03-15T07:17:29Z",
+    "source_file": "auto_post_example_twitter_post.txt",
+    "source_folder": "Needs_Action",
+    "platform": "linkedin",
+    "success": false,
+    "message": "Error: name 'BROWSER_DATA_DIR' is not defined",
+    "error": "name 'BROWSER_DATA_DIR' is not defined",
+    "content_length": 444
+  },
+  {
+    "timestamp": "2026-03-15T07:17:45Z",
+    "source_file": "auto_post_example_facebook_post.txt",
+    "source_folder": "Needs_Action",
+    "platform": "linkedin",
+    "success": false,
+    "message": "Error: name 'BROWSER_DATA_DIR' is not defined",
+    "error": "name 'BROWSER_DATA_DIR' is not defined",
+    "content_length": 604
+  },
+  {
+    "timestamp": "2026-03-15T07:18:15Z",
+    "source_file": "auto_post_example_instagram_post.txt",
+    "source_folder": "Needs_Action",
+    "platform": "linkedin",
+    "success": false,
+    "message": "Error: name 'BROWSER_DATA_DIR' is not defined",
+    "error": "name 'BROWSER_DATA_DIR' is not defined",
+    "content_length": 519
+  },
+  {
+    "timestamp": "2026-03-15T07:18:45Z",
+    "source_file": "auto_post_example_twitter_post.txt",
+    "source_folder": "Needs_Action",
+    "platform": "linkedin",
+    "success": false,
+    "message": "Error: name 'BROWSER_DATA_DIR' is not defined",
+    "error": "name 'BROWSER_DATA_DIR' is not defined",
+    "content_length": 444
+  },
+  {
+    "timestamp": "2026-03-15T07:19:15Z",
+    "source_file": "example_facebook_post.txt",
+    "source_folder": "Needs_Action",
+    "platform": "facebook",
+    "success": false,
+    "message": "Error: BrowserType.launch_persistent_context: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> C:\\Users\\HP\\AppData\\Local\\ms-playwright\\chromium-1208\\chrome-win64\\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --start-maximized --user-data-dir=D:\\Quarter-4\\hackathon-0\\browser_data\\facebook --remote-debugging-pipe about:blank\n<launched> pid=15676\nCall log:\n  - <launching> C:\\Users\\HP\\AppData\\Local\\ms-playwright\\chromium-1208\\chrome-win64\\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --start-maximized --user-data-dir=D:\\Quarter-4\\hackathon-0\\browser_data\\facebook --remote-debugging-pipe about:blank\n  - <launched> pid=15676\n  - [pid=15676] <gracefully close start>\n  - [pid=15676] <kill>\n  - [pid=15676] <will force kill>\n  - [pid=15676] taskkill stderr: ERROR: The process \"15676\" not found.\n  - [pid=15676] <process did exit: exitCode=21, signal=null>\n  - [pid=15676] starting temporary directories cleanup\n  - [pid=15676] finished temporary directories cleanup\n  - [pid=15676] <gracefully close end>\n",
+    "error": "BrowserType.launch_persistent_context: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> C:\\Users\\HP\\AppData\\Local\\ms-playwright\\chromium-1208\\chrome-win64\\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --start-maximized --user-data-dir=D:\\Quarter-4\\hackathon-0\\browser_data\\facebook --remote-debugging-pipe about:blank\n<launched> pid=15676\nCall log:\n  - <launching> C:\\Users\\HP\\AppData\\Local\\ms-playwright\\chromium-1208\\chrome-win64\\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --start-maximized --user-data-dir=D:\\Quarter-4\\hackathon-0\\browser_data\\facebook --remote-debugging-pipe about:blank\n  - <launched> pid=15676\n  - [pid=15676] <gracefully close start>\n  - [pid=15676] <kill>\n  - [pid=15676] <will force kill>\n  - [pid=15676] taskkill stderr: ERROR: The process \"15676\" not found.\n  - [pid=15676] <process did exit: exitCode=21, signal=null>\n  - [pid=15676] starting temporary directories cleanup\n  - [pid=15676] finished temporary directories cleanup\n  - [pid=15676] <gracefully close end>\n",
+    "content_length": 319
+  },
+  {
+    "timestamp": "2026-03-15T07:17:59Z",
+    "source_file": "example_facebook_post.txt",
+    "source_folder": "Needs_Action",
+    "platform": "facebook",
+    "success": false,
+    "message": "Please log in to Facebook manually",
+    "error": "Not logged in",
+    "content_length": 319
+  },
+  {
+    "timestamp": "2026-03-15T07:19:51Z",
+    "source_file": "example_gmail_send.txt",
+    "source_folder": "Needs_Action",
+    "platform": "gmail",
+    "success": false,
+    "message": "Could not authenticate with Gmail API",
+    "error": "Gmail authentication failed",
+    "content_length": 383
+  },
+  {
+    "timestamp": "2026-03-15T07:19:52Z",
+    "source_file": "example_gmail_send.txt",
+    "source_folder": "Needs_Action",
+    "platform": "gmail",
+    "success": false,
+    "message": "Could not authenticate with Gmail API",
+    "error": "Gmail authentication failed",
+    "content_length": 383
+  },
+  {
+    "timestamp": "2026-03-15T07:20:21Z",
+    "source_file": "example_instagram_post.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": false,
+    "message": "Instagram requires an image for posts",
+    "error": "Image required",
+    "content_length": 234
+  },
+  {
+    "timestamp": "2026-03-15T07:20:22Z",
+    "source_file": "example_instagram_post.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": false,
+    "message": "Instagram requires an image for posts",
+    "error": "Image required",
+    "content_length": 234
+  },
+  {
+    "timestamp": "2026-03-15T07:20:52Z",
+    "source_file": "example_twitter_post.txt",
+    "source_folder": "Needs_Action",
+    "platform": "twitter",
+    "success": false,
+    "message": "Error: BrowserType.launch_persistent_context: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> C:\\Users\\HP\\AppData\\Local\\ms-playwright\\chromium-1208\\chrome-win64\\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --start-maximized --user-data-dir=D:\\Quarter-4\\hackathon-0\\browser_data\\twitter --remote-debugging-pipe about:blank\n<launched> pid=16508\nCall log:\n  - <launching> C:\\Users\\HP\\AppData\\Local\\ms-playwright\\chromium-1208\\chrome-win64\\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --start-maximized --user-data-dir=D:\\Quarter-4\\hackathon-0\\browser_data\\twitter --remote-debugging-pipe about:blank\n  - <launched> pid=16508\n  - [pid=16508] <gracefully close start>\n  - [pid=16508] <kill>\n  - [pid=16508] <will force kill>\n  - [pid=16508] taskkill stderr: ERROR: The process \"16508\" not found.\n  - [pid=16508] <process did exit: exitCode=21, signal=null>\n  - [pid=16508] starting temporary directories cleanup\n  - [pid=16508] finished temporary directories cleanup\n  - [pid=16508] <gracefully close end>\n",
+    "error": "BrowserType.launch_persistent_context: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> C:\\Users\\HP\\AppData\\Local\\ms-playwright\\chromium-1208\\chrome-win64\\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --start-maximized --user-data-dir=D:\\Quarter-4\\hackathon-0\\browser_data\\twitter --remote-debugging-pipe about:blank\n<launched> pid=16508\nCall log:\n  - <launching> C:\\Users\\HP\\AppData\\Local\\ms-playwright\\chromium-1208\\chrome-win64\\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --start-maximized --user-data-dir=D:\\Quarter-4\\hackathon-0\\browser_data\\twitter --remote-debugging-pipe about:blank\n  - <launched> pid=16508\n  - [pid=16508] <gracefully close start>\n  - [pid=16508] <kill>\n  - [pid=16508] <will force kill>\n  - [pid=16508] taskkill stderr: ERROR: The process \"16508\" not found.\n  - [pid=16508] <process did exit: exitCode=21, signal=null>\n  - [pid=16508] starting temporary directories cleanup\n  - [pid=16508] finished temporary directories cleanup\n  - [pid=16508] <gracefully close end>\n",
+    "content_length": 159
+  },
+  {
+    "timestamp": "2026-03-15T07:20:51Z",
+    "source_file": "example_twitter_post.txt",
+    "source_folder": "Needs_Action",
+    "platform": "twitter",
+    "success": false,
+    "message": "Could not find tweet composition box",
+    "error": "Tweet box not found",
+    "content_length": 159
+  },
+  {
+    "timestamp": "2026-03-15T07:26:08Z",
+    "source_file": "auto_post_example_facebook_post.txt",
+    "source_folder": "Needs_Action",
+    "platform": "linkedin",
+    "success": false,
+    "message": "Please log in to LinkedIn",
+    "error": "Not logged in",
+    "content_length": 604
+  },
+  {
+    "timestamp": "2026-03-15T07:27:59Z",
+    "source_file": "auto_post_example_instagram_post.txt",
+    "source_folder": "Needs_Action",
+    "platform": "linkedin",
+    "success": false,
+    "message": "Error: 'PlaywrightContextManager' object has no attribute '_playwright'",
+    "error": "'PlaywrightContextManager' object has no attribute '_playwright'",
+    "content_length": 519
+  },
+  {
+    "timestamp": "2026-03-15T07:28:29Z",
+    "source_file": "auto_post_example_twitter_post.txt",
+    "source_folder": "Needs_Action",
+    "platform": "linkedin",
+    "success": false,
+    "message": "Error: 'PlaywrightContextManager' object has no attribute '_playwright'",
+    "error": "'PlaywrightContextManager' object has no attribute '_playwright'",
+    "content_length": 444
+  },
+  {
+    "timestamp": "2026-03-15T07:28:59Z",
+    "source_file": "example_facebook_post.txt",
+    "source_folder": "Needs_Action",
+    "platform": "facebook",
+    "success": false,
+    "message": "Error: 'PlaywrightContextManager' object has no attribute '_playwright'",
+    "error": "'PlaywrightContextManager' object has no attribute '_playwright'",
+    "content_length": 319
+  },
+  {
+    "timestamp": "2026-03-15T07:29:29Z",
+    "source_file": "example_gmail_send.txt",
+    "source_folder": "Needs_Action",
+    "platform": "gmail",
+    "success": false,
+    "message": "Could not authenticate with Gmail API",
+    "error": "Gmail authentication failed",
+    "content_length": 383
+  },
+  {
+    "timestamp": "2026-03-15T07:30:00Z",
+    "source_file": "example_instagram_post.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": false,
+    "message": "Instagram requires an image for posts",
+    "error": "Image required",
+    "content_length": 234
+  },
+  {
+    "timestamp": "2026-03-15T07:30:30Z",
+    "source_file": "example_twitter_post.txt",
+    "source_folder": "Needs_Action",
+    "platform": "twitter",
+    "success": false,
+    "message": "Error: 'PlaywrightContextManager' object has no attribute '_playwright'",
+    "error": "'PlaywrightContextManager' object has no attribute '_playwright'",
+    "content_length": 159
+  },
+  {
+    "timestamp": "2026-03-15T07:39:34Z",
+    "source_file": "auto_post_example_facebook_post.txt",
+    "source_folder": "Needs_Action",
+    "platform": "facebook",
+    "success": false,
+    "message": "Error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"div[role=\\\"textbox\\\"][contenteditable=\\\"true\\\"]\").first\n    - locator resolved to <div tabindex=\"0\" role=\"textbox\" spellcheck=\"true\" contenteditable=\"true\" data-lexical-editor=\"true\" aria-placeholder=\"What's on your mind, Usman?\" class=\"xzsf02u x1a2a7pz x1n2onr6 x14wi4xw x9f619 x1lliihq x5yr21d xh8yej3 notranslate\">\u2026</div>\n  - attempting click action\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <img height=\"190\" referrerpolicy=\"origin-when-cross-origin\" class=\"xz74otr x15mokao x1ga7v0g x16uus16 xbiv7yw\" alt=\"Post and reel default audience merge dialogue image\" src=\"/images/assets_DO_NOT_HARDCODE/format_merge_announcement_art/format-merge-announcement-art.png\"/> from <div>\u2026</div> subtree intercepts pointer events\n    - retrying click action\n    - waiting 20ms\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <img height=\"190\" referrerpolicy=\"origin-when-cross-origin\" class=\"xz74otr x15mokao x1ga7v0g x16uus16 xbiv7yw\" alt=\"Post and reel default audience merge dialogue image\" src=\"/images/assets_DO_NOT_HARDCODE/format_merge_announcement_art/format-merge-announcement-art.png\"/> from <div>\u2026</div> subtree intercepts pointer events\n    - retrying click action\n      - waiting 100ms\n    55 \u00d7 waiting for element to be visible, enabled and stable\n       - element is visible, enabled and stable\n       - scrolling into view if needed\n       - done scrolling\n       - <img height=\"190\" referrerpolicy=\"origin-when-cross-origin\" class=\"xz74otr x15mokao x1ga7v0g x16uus16 xbiv7yw\" alt=\"Post and reel default audience merge dialogue image\" src=\"/images/assets_DO_NOT_HARDCODE/format_merge_announcement_art/format-merge-announcement-art.png\"/> from <div>\u2026</div> subtree intercepts pointer events\n     - retrying click action\n       - waiting 500ms\n",
+    "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"div[role=\\\"textbox\\\"][contenteditable=\\\"true\\\"]\").first\n    - locator resolved to <div tabindex=\"0\" role=\"textbox\" spellcheck=\"true\" contenteditable=\"true\" data-lexical-editor=\"true\" aria-placeholder=\"What's on your mind, Usman?\" class=\"xzsf02u x1a2a7pz x1n2onr6 x14wi4xw x9f619 x1lliihq x5yr21d xh8yej3 notranslate\">\u2026</div>\n  - attempting click action\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <img height=\"190\" referrerpolicy=\"origin-when-cross-origin\" class=\"xz74otr x15mokao x1ga7v0g x16uus16 xbiv7yw\" alt=\"Post and reel default audience merge dialogue image\" src=\"/images/assets_DO_NOT_HARDCODE/format_merge_announcement_art/format-merge-announcement-art.png\"/> from <div>\u2026</div> subtree intercepts pointer events\n    - retrying click action\n    - waiting 20ms\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <img height=\"190\" referrerpolicy=\"origin-when-cross-origin\" class=\"xz74otr x15mokao x1ga7v0g x16uus16 xbiv7yw\" alt=\"Post and reel default audience merge dialogue image\" src=\"/images/assets_DO_NOT_HARDCODE/format_merge_announcement_art/format-merge-announcement-art.png\"/> from <div>\u2026</div> subtree intercepts pointer events\n    - retrying click action\n      - waiting 100ms\n    55 \u00d7 waiting for element to be visible, enabled and stable\n       - element is visible, enabled and stable\n       - scrolling into view if needed\n       - done scrolling\n       - <img height=\"190\" referrerpolicy=\"origin-when-cross-origin\" class=\"xz74otr x15mokao x1ga7v0g x16uus16 xbiv7yw\" alt=\"Post and reel default audience merge dialogue image\" src=\"/images/assets_DO_NOT_HARDCODE/format_merge_announcement_art/format-merge-announcement-art.png\"/> from <div>\u2026</div> subtree intercepts pointer events\n     - retrying click action\n       - waiting 500ms\n",
+    "content_length": 604
+  },
+  {
+    "timestamp": "2026-03-15T07:46:06Z",
+    "source_file": "auto_post_example_facebook_post.txt",
+    "source_folder": "Needs_Action",
+    "platform": "facebook",
+    "success": false,
+    "message": "Error: BrowserType.launch_persistent_context: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> C:\\Users\\HP\\AppData\\Local\\ms-playwright\\chromium-1208\\chrome-win64\\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --start-maximized --user-data-dir=D:\\Quarter-4\\hackathon-0\\browser_data\\facebook --remote-debugging-pipe about:blank\n<launched> pid=5728\nCall log:\n  - <launching> C:\\Users\\HP\\AppData\\Local\\ms-playwright\\chromium-1208\\chrome-win64\\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --start-maximized --user-data-dir=D:\\Quarter-4\\hackathon-0\\browser_data\\facebook --remote-debugging-pipe about:blank\n  - <launched> pid=5728\n  - [pid=5728] <gracefully close start>\n  - [pid=5728] <kill>\n  - [pid=5728] <will force kill>\n  - [pid=5728] taskkill stderr: ERROR: The process \"5728\" not found.\n  - [pid=5728] <process did exit: exitCode=21, signal=null>\n  - [pid=5728] starting temporary directories cleanup\n  - [pid=5728] finished temporary directories cleanup\n  - [pid=5728] <gracefully close end>\n",
+    "error": "BrowserType.launch_persistent_context: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> C:\\Users\\HP\\AppData\\Local\\ms-playwright\\chromium-1208\\chrome-win64\\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --start-maximized --user-data-dir=D:\\Quarter-4\\hackathon-0\\browser_data\\facebook --remote-debugging-pipe about:blank\n<launched> pid=5728\nCall log:\n  - <launching> C:\\Users\\HP\\AppData\\Local\\ms-playwright\\chromium-1208\\chrome-win64\\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --start-maximized --user-data-dir=D:\\Quarter-4\\hackathon-0\\browser_data\\facebook --remote-debugging-pipe about:blank\n  - <launched> pid=5728\n  - [pid=5728] <gracefully close start>\n  - [pid=5728] <kill>\n  - [pid=5728] <will force kill>\n  - [pid=5728] taskkill stderr: ERROR: The process \"5728\" not found.\n  - [pid=5728] <process did exit: exitCode=21, signal=null>\n  - [pid=5728] starting temporary directories cleanup\n  - [pid=5728] finished temporary directories cleanup\n  - [pid=5728] <gracefully close end>\n",
+    "content_length": 604
+  },
+  {
+    "timestamp": "2026-03-15T07:46:33Z",
+    "source_file": "auto_post_example_facebook_post.txt",
+    "source_folder": "Needs_Action",
+    "platform": "facebook",
+    "success": false,
+    "message": "Error: BrowserType.launch_persistent_context: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> C:\\Users\\HP\\AppData\\Local\\ms-playwright\\chromium-1208\\chrome-win64\\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --start-maximized --user-data-dir=D:\\Quarter-4\\hackathon-0\\browser_data\\facebook --remote-debugging-pipe about:blank\n<launched> pid=17884\nCall log:\n  - <launching> C:\\Users\\HP\\AppData\\Local\\ms-playwright\\chromium-1208\\chrome-win64\\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --start-maximized --user-data-dir=D:\\Quarter-4\\hackathon-0\\browser_data\\facebook --remote-debugging-pipe about:blank\n  - <launched> pid=17884\n  - [pid=17884] <gracefully close start>\n  - [pid=17884] <kill>\n  - [pid=17884] <will force kill>\n  - [pid=17884] taskkill stderr: ERROR: The process \"17884\" not found.\n  - [pid=17884] <process did exit: exitCode=21, signal=null>\n  - [pid=17884] starting temporary directories cleanup\n  - [pid=17884] finished temporary directories cleanup\n  - [pid=17884] <gracefully close end>\n",
+    "error": "BrowserType.launch_persistent_context: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> C:\\Users\\HP\\AppData\\Local\\ms-playwright\\chromium-1208\\chrome-win64\\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --start-maximized --user-data-dir=D:\\Quarter-4\\hackathon-0\\browser_data\\facebook --remote-debugging-pipe about:blank\n<launched> pid=17884\nCall log:\n  - <launching> C:\\Users\\HP\\AppData\\Local\\ms-playwright\\chromium-1208\\chrome-win64\\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --start-maximized --user-data-dir=D:\\Quarter-4\\hackathon-0\\browser_data\\facebook --remote-debugging-pipe about:blank\n  - <launched> pid=17884\n  - [pid=17884] <gracefully close start>\n  - [pid=17884] <kill>\n  - [pid=17884] <will force kill>\n  - [pid=17884] taskkill stderr: ERROR: The process \"17884\" not found.\n  - [pid=17884] <process did exit: exitCode=21, signal=null>\n  - [pid=17884] starting temporary directories cleanup\n  - [pid=17884] finished temporary directories cleanup\n  - [pid=17884] <gracefully close end>\n",
+    "content_length": 604
+  },
+  {
+    "timestamp": "2026-03-15T07:46:41Z",
+    "source_file": "auto_post_example_instagram_post.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": false,
+    "message": "Could not find Create button",
+    "error": "Create button not found",
+    "content_length": 519
+  },
+  {
+    "timestamp": "2026-03-15T07:44:55Z",
+    "source_file": "auto_post_example_facebook_post.txt",
+    "source_folder": "Needs_Action",
+    "platform": "facebook",
+    "success": false,
+    "message": "Error: Locator.click: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> C:\\Users\\HP\\AppData\\Local\\ms-playwright\\chromium-1208\\chrome-win64\\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --start-maximized --user-data-dir=D:\\Quarter-4\\hackathon-0\\browser_data\\facebook --remote-debugging-pipe about:blank\n<launched> pid=17432\n[pid=17432][err] [17432:12720:0315/124532.465:ERROR:google_apis\\gcm\\engine\\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT\n[pid=17432][err] [17432:12720:0315/124557.947:ERROR:google_apis\\gcm\\engine\\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT\n[pid=17432][err] [17432:12720:0315/124651.198:ERROR:google_apis\\gcm\\engine\\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT\nCall log:\n  - waiting for locator(\"div[role=\\\"button\\\"]:has-text(\\\"Post\\\")\").first\n    - locator resolved to <div tabindex=\"0\" role=\"button\" aria-label=\"Add to your post\" class=\"x1i10hfl x1qjc9v5 xjbqb8w xjqpnuy xc5r6h4 xqeqjp1 x1phubyo x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xdl72j9 x2lah0s x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak x2lwn1j xeuugli xexx8yu xyri2b x18d9i69 x1c1uobl x1n2onr6 x16tdsg8 x1hl2dhg xggy1nq x1ja2u2z x1t137rt x1fmog5m xu25z0z x140muxe xo1y3bh x3nfvp2 x1q0g3np x87ps6o x1lku1pv x1a2a7pz\">\u2026</div>\n  - attempting click action\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <span dir=\"auto\" class=\"x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1lliihq x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x xudqn12 x3x7a5m x6prxxf xvq8zen x1s688f xzsf02u x1yc453h\">#TechCommunityIndia</span> from <div>\u2026</div> subtree intercepts pointer events\n    - retrying click action\n    - waiting 20ms\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <span dir=\"auto\" class=\"x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1lliihq x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x xudqn12 x3x7a5m x6prxxf xvq8zen x1s688f xzsf02u x1yc453h\">#TechCommunityIndia</span> from <div>\u2026</div> subtree intercepts pointer events\n    - retrying click action\n      - waiting 100ms\n    49 \u00d7 waiting for element to be visible, enabled and stable\n       - element is visible, enabled and stable\n       - scrolling into view if needed\n       - done scrolling\n       - <span dir=\"auto\" class=\"x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1lliihq x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x xudqn12 x3x7a5m x6prxxf xvq8zen x1s688f xzsf02u x1yc453h\">#TechCommunityIndia</span> from <div>\u2026</div> subtree intercepts pointer events\n     - retrying click action\n       - waiting 500ms\n    - waiting for element to be visible, enabled and stable\n    - element is visible, enabled and stable\n    - scrolling into view if needed\n    - done scrolling\n",
+    "error": "Locator.click: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> C:\\Users\\HP\\AppData\\Local\\ms-playwright\\chromium-1208\\chrome-win64\\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --start-maximized --user-data-dir=D:\\Quarter-4\\hackathon-0\\browser_data\\facebook --remote-debugging-pipe about:blank\n<launched> pid=17432\n[pid=17432][err] [17432:12720:0315/124532.465:ERROR:google_apis\\gcm\\engine\\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT\n[pid=17432][err] [17432:12720:0315/124557.947:ERROR:google_apis\\gcm\\engine\\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT\n[pid=17432][err] [17432:12720:0315/124651.198:ERROR:google_apis\\gcm\\engine\\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT\nCall log:\n  - waiting for locator(\"div[role=\\\"button\\\"]:has-text(\\\"Post\\\")\").first\n    - locator resolved to <div tabindex=\"0\" role=\"button\" aria-label=\"Add to your post\" class=\"x1i10hfl x1qjc9v5 xjbqb8w xjqpnuy xc5r6h4 xqeqjp1 x1phubyo x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xdl72j9 x2lah0s x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak x2lwn1j xeuugli xexx8yu xyri2b x18d9i69 x1c1uobl x1n2onr6 x16tdsg8 x1hl2dhg xggy1nq x1ja2u2z x1t137rt x1fmog5m xu25z0z x140muxe xo1y3bh x3nfvp2 x1q0g3np x87ps6o x1lku1pv x1a2a7pz\">\u2026</div>\n  - attempting click action\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <span dir=\"auto\" class=\"x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1lliihq x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x xudqn12 x3x7a5m x6prxxf xvq8zen x1s688f xzsf02u x1yc453h\">#TechCommunityIndia</span> from <div>\u2026</div> subtree intercepts pointer events\n    - retrying click action\n    - waiting 20ms\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <span dir=\"auto\" class=\"x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1lliihq x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x xudqn12 x3x7a5m x6prxxf xvq8zen x1s688f xzsf02u x1yc453h\">#TechCommunityIndia</span> from <div>\u2026</div> subtree intercepts pointer events\n    - retrying click action\n      - waiting 100ms\n    49 \u00d7 waiting for element to be visible, enabled and stable\n       - element is visible, enabled and stable\n       - scrolling into view if needed\n       - done scrolling\n       - <span dir=\"auto\" class=\"x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1lliihq x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x xudqn12 x3x7a5m x6prxxf xvq8zen x1s688f xzsf02u x1yc453h\">#TechCommunityIndia</span> from <div>\u2026</div> subtree intercepts pointer events\n     - retrying click action\n       - waiting 500ms\n    - waiting for element to be visible, enabled and stable\n    - element is visible, enabled and stable\n    - scrolling into view if needed\n    - done scrolling\n",
+    "content_length": 604
+  },
+  {
+    "timestamp": "2026-03-15T07:47:24Z",
+    "source_file": "auto_post_example_twitter_post.txt",
+    "source_folder": "Needs_Action",
+    "platform": "twitter",
+    "success": false,
+    "message": "Tweet exceeds 280 characters (444 chars)",
+    "error": "Content too long",
+    "content_length": 444
+  },
+  {
+    "timestamp": "2026-03-15T07:47:54Z",
+    "source_file": "example_facebook_post.txt",
+    "source_folder": "Needs_Action",
+    "platform": "facebook",
+    "success": false,
+    "message": "Error: BrowserType.launch_persistent_context: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> C:\\Users\\HP\\AppData\\Local\\ms-playwright\\chromium-1208\\chrome-win64\\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --start-maximized --user-data-dir=D:\\Quarter-4\\hackathon-0\\browser_data\\facebook --remote-debugging-pipe about:blank\n<launched> pid=15660\nCall log:\n  - <launching> C:\\Users\\HP\\AppData\\Local\\ms-playwright\\chromium-1208\\chrome-win64\\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --start-maximized --user-data-dir=D:\\Quarter-4\\hackathon-0\\browser_data\\facebook --remote-debugging-pipe about:blank\n  - <launched> pid=15660\n  - [pid=15660] <gracefully close start>\n  - [pid=15660] <kill>\n  - [pid=15660] <will force kill>\n  - [pid=15660] taskkill stderr: ERROR: The process \"15660\" not found.\n  - [pid=15660] <process did exit: exitCode=21, signal=null>\n  - [pid=15660] starting temporary directories cleanup\n  - [pid=15660] finished temporary directories cleanup\n  - [pid=15660] <gracefully close end>\n",
+    "error": "BrowserType.launch_persistent_context: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> C:\\Users\\HP\\AppData\\Local\\ms-playwright\\chromium-1208\\chrome-win64\\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --start-maximized --user-data-dir=D:\\Quarter-4\\hackathon-0\\browser_data\\facebook --remote-debugging-pipe about:blank\n<launched> pid=15660\nCall log:\n  - <launching> C:\\Users\\HP\\AppData\\Local\\ms-playwright\\chromium-1208\\chrome-win64\\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --start-maximized --user-data-dir=D:\\Quarter-4\\hackathon-0\\browser_data\\facebook --remote-debugging-pipe about:blank\n  - <launched> pid=15660\n  - [pid=15660] <gracefully close start>\n  - [pid=15660] <kill>\n  - [pid=15660] <will force kill>\n  - [pid=15660] taskkill stderr: ERROR: The process \"15660\" not found.\n  - [pid=15660] <process did exit: exitCode=21, signal=null>\n  - [pid=15660] starting temporary directories cleanup\n  - [pid=15660] finished temporary directories cleanup\n  - [pid=15660] <gracefully close end>\n",
+    "content_length": 319
+  },
+  {
+    "timestamp": "2026-03-15T07:47:52Z",
+    "source_file": "auto_post_example_instagram_post.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": false,
+    "message": "Could not find Create button",
+    "error": "Create button not found",
+    "content_length": 519
+  },
+  {
+    "timestamp": "2026-03-15T07:48:37Z",
+    "source_file": "example_gmail_send.txt",
+    "source_folder": "Needs_Action",
+    "platform": "gmail",
+    "success": false,
+    "message": "Could not authenticate with Gmail API",
+    "error": "Gmail authentication failed",
+    "content_length": 383
+  },
+  {
+    "timestamp": "2026-03-15T07:48:39Z",
+    "source_file": "auto_post_example_twitter_post.txt",
+    "source_folder": "Needs_Action",
+    "platform": "twitter",
+    "success": false,
+    "message": "Tweet exceeds 280 characters (444 chars)",
+    "error": "Content too long",
+    "content_length": 444
+  },
+  {
+    "timestamp": "2026-03-15T07:49:07Z",
+    "source_file": "example_instagram_post.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": false,
+    "message": "Could not find Create button",
+    "error": "Create button not found",
+    "content_length": 234
+  },
+  {
+    "timestamp": "2026-03-15T07:49:09Z",
+    "source_file": "example_facebook_post.txt",
+    "source_folder": "Needs_Action",
+    "platform": "facebook",
+    "success": true,
+    "message": "Post published successfully",
+    "error": null,
+    "content_length": 319
+  },
+  {
+    "timestamp": "2026-03-15T07:49:55Z",
+    "source_file": "example_twitter_post.txt",
+    "source_folder": "Needs_Action",
+    "platform": "twitter",
+    "success": false,
+    "message": "Please log in to Twitter manually",
+    "error": "Not logged in",
+    "content_length": 159
+  },
+  {
+    "timestamp": "2026-03-15T07:51:14Z",
+    "source_file": "example_gmail_send.txt",
+    "source_folder": "Needs_Action",
+    "platform": "gmail",
+    "success": false,
+    "message": "Could not authenticate with Gmail API",
+    "error": "Gmail authentication failed",
+    "content_length": 383
+  },
+  {
+    "timestamp": "2026-03-15T07:51:44Z",
+    "source_file": "example_instagram_post.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": false,
+    "message": "Could not find Create button",
+    "error": "Create button not found",
+    "content_length": 234
+  },
+  {
+    "timestamp": "2026-03-15T07:52:22Z",
+    "source_file": "example_twitter_post.txt",
+    "source_folder": "Needs_Action",
+    "platform": "twitter",
+    "success": false,
+    "message": "Please log in to Twitter manually",
+    "error": "Not logged in",
+    "content_length": 159
+  },
+  {
+    "timestamp": "2026-03-15T08:12:39Z",
+    "source_file": "auto_post_example_facebook_post.txt",
+    "source_folder": "Needs_Action",
+    "platform": "facebook",
+    "success": false,
+    "message": "Error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"div[role=\\\"button\\\"]:has-text(\\\"Post\\\")\").first\n    - locator resolved to <div tabindex=\"0\" role=\"button\" aria-label=\"Add to your post\" class=\"x1i10hfl x1qjc9v5 xjbqb8w xjqpnuy xc5r6h4 xqeqjp1 x1phubyo x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xdl72j9 x2lah0s x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak x2lwn1j xeuugli xexx8yu xyri2b x18d9i69 x1c1uobl x1n2onr6 x16tdsg8 x1hl2dhg xggy1nq x1ja2u2z x1t137rt x1fmog5m xu25z0z x140muxe xo1y3bh x3nfvp2 x1q0g3np x87ps6o x1lku1pv x1a2a7pz\">\u2026</div>\n  - attempting click action\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <span dir=\"auto\" class=\"x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1lliihq x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x xudqn12 x3x7a5m x6prxxf xvq8zen x1s688f xzsf02u x1yc453h\">#TechCommunityIndia</span> from <div>\u2026</div> subtree intercepts pointer events\n    - retrying click action\n    - waiting 20ms\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <span dir=\"auto\" class=\"x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1lliihq x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x xudqn12 x3x7a5m x6prxxf xvq8zen x1s688f xzsf02u x1yc453h\">#TechCommunityIndia</span> from <div>\u2026</div> subtree intercepts pointer events\n    - retrying click action\n      - waiting 100ms\n    56 \u00d7 waiting for element to be visible, enabled and stable\n       - element is visible, enabled and stable\n       - scrolling into view if needed\n       - done scrolling\n       - <span dir=\"auto\" class=\"x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1lliihq x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x xudqn12 x3x7a5m x6prxxf xvq8zen x1s688f xzsf02u x1yc453h\">#TechCommunityIndia</span> from <div>\u2026</div> subtree intercepts pointer events\n     - retrying click action\n       - waiting 500ms\n",
+    "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"div[role=\\\"button\\\"]:has-text(\\\"Post\\\")\").first\n    - locator resolved to <div tabindex=\"0\" role=\"button\" aria-label=\"Add to your post\" class=\"x1i10hfl x1qjc9v5 xjbqb8w xjqpnuy xc5r6h4 xqeqjp1 x1phubyo x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xdl72j9 x2lah0s x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak x2lwn1j xeuugli xexx8yu xyri2b x18d9i69 x1c1uobl x1n2onr6 x16tdsg8 x1hl2dhg xggy1nq x1ja2u2z x1t137rt x1fmog5m xu25z0z x140muxe xo1y3bh x3nfvp2 x1q0g3np x87ps6o x1lku1pv x1a2a7pz\">\u2026</div>\n  - attempting click action\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <span dir=\"auto\" class=\"x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1lliihq x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x xudqn12 x3x7a5m x6prxxf xvq8zen x1s688f xzsf02u x1yc453h\">#TechCommunityIndia</span> from <div>\u2026</div> subtree intercepts pointer events\n    - retrying click action\n    - waiting 20ms\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <span dir=\"auto\" class=\"x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1lliihq x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x xudqn12 x3x7a5m x6prxxf xvq8zen x1s688f xzsf02u x1yc453h\">#TechCommunityIndia</span> from <div>\u2026</div> subtree intercepts pointer events\n    - retrying click action\n      - waiting 100ms\n    56 \u00d7 waiting for element to be visible, enabled and stable\n       - element is visible, enabled and stable\n       - scrolling into view if needed\n       - done scrolling\n       - <span dir=\"auto\" class=\"x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1lliihq x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x xudqn12 x3x7a5m x6prxxf xvq8zen x1s688f xzsf02u x1yc453h\">#TechCommunityIndia</span> from <div>\u2026</div> subtree intercepts pointer events\n     - retrying click action\n       - waiting 500ms\n",
+    "content_length": 604
+  },
+  {
+    "timestamp": "2026-03-15T08:15:24Z",
+    "source_file": "auto_post_example_instagram_post.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": false,
+    "message": "Could not find Create button",
+    "error": "Create button not found",
+    "content_length": 519
+  },
+  {
+    "timestamp": "2026-03-15T08:16:04Z",
+    "source_file": "auto_post_example_twitter_post.txt",
+    "source_folder": "Needs_Action",
+    "platform": "twitter",
+    "success": false,
+    "message": "Tweet exceeds 280 characters (444 chars)",
+    "error": "Content too long",
+    "content_length": 444
+  },
+  {
+    "timestamp": "2026-03-15T08:18:19Z",
+    "source_file": "auto_post_example_facebook_post.txt",
+    "source_folder": "Needs_Action",
+    "platform": "facebook",
+    "success": true,
+    "message": "Post published successfully",
+    "error": null,
+    "content_length": 604
+  },
+  {
+    "timestamp": "2026-03-15T08:21:06Z",
+    "source_file": "auto_post_example_instagram_post.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": false,
+    "message": "Error: Locator.set_input_files: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"input[type=\\\"file\\\"]\").first\n",
+    "error": "Locator.set_input_files: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"input[type=\\\"file\\\"]\").first\n",
+    "content_length": 519
+  },
+  {
+    "timestamp": "2026-03-15T08:22:24Z",
+    "source_file": "auto_post_example_twitter_post.txt",
+    "source_folder": "Needs_Action",
+    "platform": "twitter",
+    "success": false,
+    "message": "",
+    "error": null,
+    "content_length": 444
+  },
+  {
+    "timestamp": "2026-03-15T08:24:34Z",
+    "source_file": "auto_post_facebook_ai_neural_network.txt",
+    "source_folder": "Needs_Action",
+    "platform": "linkedin",
+    "success": false,
+    "message": "Error: Locator.type: Target page, context or browser has been closed\nCall log:\n  - waiting for locator(\"div[role=\\\"textbox\\\"]\").first\n",
+    "error": "Locator.type: Target page, context or browser has been closed\nCall log:\n  - waiting for locator(\"div[role=\\\"textbox\\\"]\").first\n",
+    "content_length": 946
+  },
+  {
+    "timestamp": "2026-03-15T08:27:45Z",
+    "source_file": "auto_post_example_instagram_post.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": false,
+    "message": "Could not find file input after clicking Create: Locator.wait_for: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator(\"input[type=\\\"file\\\"]\").first\n",
+    "error": "File input not found",
+    "content_length": 519
+  },
+  {
+    "timestamp": "2026-03-15T08:28:45Z",
+    "source_file": "auto_post_example_twitter_post.txt",
+    "source_folder": "Needs_Action",
+    "platform": "twitter",
+    "success": true,
+    "message": "Tweet posted successfully",
+    "error": null,
+    "content_length": 444
+  },
+  {
+    "timestamp": "2026-03-15T08:38:16Z",
+    "source_file": "auto_post_example_instagram_post.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": false,
+    "message": "Error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"textarea[aria-label*=\\\"caption\\\"]\").first\n",
+    "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"textarea[aria-label*=\\\"caption\\\"]\").first\n",
+    "content_length": 519
+  },
+  {
+    "timestamp": "2026-03-15T08:41:42Z",
+    "source_file": "auto_post_example_instagram_post.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": false,
+    "message": "Error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"div[role=\\\"button\\\"]:has-text(\\\"Share\\\")\").first\n    - locator resolved to <div tabindex=\"0\" role=\"button\" class=\"x1i10hfl x1qjc9v5 xjbqb8w xjqpnuy xc5r6h4 xqeqjp1 x1phubyo x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xdl72j9 x2lah0s x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak x2lwn1j xeuugli x1n2onr6 x16tdsg8 x1hl2dhg xggy1nq x1ja2u2z x1t137rt x1fmog5m xu25z0z x140muxe xo1y3bh x3nfvp2 x1q0g3np x87ps6o x1lku1pv x1a2a7pz x1epzrsm xpzwpp9 xus2keu x1y1aw1k xf159sx xwib8y2 xmzvs34\">\u2026</div>\n  - attempting click action\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div class=\"x1qjc9v5 x9f619 x78zum5 xdt5ytf x1iyjqo2 xl56j7k\">\u2026</div> from <div class=\"x1n2onr6 xzkaem6\">\u2026</div> subtree intercepts pointer events\n    - retrying click action\n    - waiting 20ms\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div class=\"x1qjc9v5 x9f619 x78zum5 xdt5ytf x1iyjqo2 xl56j7k\">\u2026</div> from <div class=\"x1n2onr6 xzkaem6\">\u2026</div> subtree intercepts pointer events\n    - retrying click action\n      - waiting 100ms\n    54 \u00d7 waiting for element to be visible, enabled and stable\n       - element is visible, enabled and stable\n       - scrolling into view if needed\n       - done scrolling\n       - <div class=\"x1qjc9v5 x9f619 x78zum5 xdt5ytf x1iyjqo2 xl56j7k\">\u2026</div> from <div class=\"x1n2onr6 xzkaem6\">\u2026</div> subtree intercepts pointer events\n     - retrying click action\n       - waiting 500ms\n",
+    "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"div[role=\\\"button\\\"]:has-text(\\\"Share\\\")\").first\n    - locator resolved to <div tabindex=\"0\" role=\"button\" class=\"x1i10hfl x1qjc9v5 xjbqb8w xjqpnuy xc5r6h4 xqeqjp1 x1phubyo x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xdl72j9 x2lah0s x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak x2lwn1j xeuugli x1n2onr6 x16tdsg8 x1hl2dhg xggy1nq x1ja2u2z x1t137rt x1fmog5m xu25z0z x140muxe xo1y3bh x3nfvp2 x1q0g3np x87ps6o x1lku1pv x1a2a7pz x1epzrsm xpzwpp9 xus2keu x1y1aw1k xf159sx xwib8y2 xmzvs34\">\u2026</div>\n  - attempting click action\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div class=\"x1qjc9v5 x9f619 x78zum5 xdt5ytf x1iyjqo2 xl56j7k\">\u2026</div> from <div class=\"x1n2onr6 xzkaem6\">\u2026</div> subtree intercepts pointer events\n    - retrying click action\n    - waiting 20ms\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div class=\"x1qjc9v5 x9f619 x78zum5 xdt5ytf x1iyjqo2 xl56j7k\">\u2026</div> from <div class=\"x1n2onr6 xzkaem6\">\u2026</div> subtree intercepts pointer events\n    - retrying click action\n      - waiting 100ms\n    54 \u00d7 waiting for element to be visible, enabled and stable\n       - element is visible, enabled and stable\n       - scrolling into view if needed\n       - done scrolling\n       - <div class=\"x1qjc9v5 x9f619 x78zum5 xdt5ytf x1iyjqo2 xl56j7k\">\u2026</div> from <div class=\"x1n2onr6 xzkaem6\">\u2026</div> subtree intercepts pointer events\n     - retrying click action\n       - waiting 500ms\n",
+    "content_length": 519
+  },
+  {
+    "timestamp": "2026-03-15T08:46:26Z",
+    "source_file": "auto_post_example_instagram_post.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": true,
+    "message": "Post published successfully",
+    "error": null,
+    "content_length": 519
+  },
+  {
+    "timestamp": "2026-03-15T08:49:40Z",
+    "source_file": "facebook_ai_neural_network.txt",
+    "source_folder": "Needs_Action",
+    "platform": "facebook",
+    "success": true,
+    "message": "Post published successfully",
+    "error": null,
+    "content_length": 946
+  },
+  {
+    "timestamp": "2026-03-15T08:54:25Z",
+    "source_file": "instagram_ai_neural_network.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": false,
+    "message": "Instagram requires an image for posts",
+    "error": "Image required",
+    "content_length": 522
+  },
+  {
+    "timestamp": "2026-03-15T08:54:55Z",
+    "source_file": "twitter_ai_neural_network.txt",
+    "source_folder": "Needs_Action",
+    "platform": "twitter",
+    "success": true,
+    "message": "Tweet posted successfully",
+    "error": null,
+    "content_length": 326
+  },
+  {
+    "timestamp": "2026-03-15T08:58:25Z",
+    "source_file": "instagram_ai_neural_network.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": true,
+    "message": "Post published successfully",
+    "error": null,
+    "content_length": 522
+  },
+  {
+    "timestamp": "2026-03-15T09:16:09Z",
+    "source_file": "auto_post_instagram_ai_neural_network.txt",
+    "source_folder": "Needs_Action",
+    "platform": "linkedin",
+    "success": false,
+    "message": "Error: BrowserType.launch_persistent_context: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> C:\\Users\\HP\\AppData\\Local\\ms-playwright\\chromium-1208\\chrome-win64\\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --start-maximized --user-data-dir=D:\\Quarter-4\\hackathon-0\\browser_data\\linkedin --remote-debugging-pipe about:blank\n<launched> pid=12772\nCall log:\n  - <launching> C:\\Users\\HP\\AppData\\Local\\ms-playwright\\chromium-1208\\chrome-win64\\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --start-maximized --user-data-dir=D:\\Quarter-4\\hackathon-0\\browser_data\\linkedin --remote-debugging-pipe about:blank\n  - <launched> pid=12772\n  - [pid=12772] <gracefully close start>\n  - [pid=12772] <kill>\n  - [pid=12772] <will force kill>\n  - [pid=12772] taskkill stderr: ERROR: The process \"12772\" not found.\n  - [pid=12772] <process did exit: exitCode=21, signal=null>\n  - [pid=12772] starting temporary directories cleanup\n  - [pid=12772] finished temporary directories cleanup\n  - [pid=12772] <gracefully close end>\n",
+    "error": "BrowserType.launch_persistent_context: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> C:\\Users\\HP\\AppData\\Local\\ms-playwright\\chromium-1208\\chrome-win64\\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --start-maximized --user-data-dir=D:\\Quarter-4\\hackathon-0\\browser_data\\linkedin --remote-debugging-pipe about:blank\n<launched> pid=12772\nCall log:\n  - <launching> C:\\Users\\HP\\AppData\\Local\\ms-playwright\\chromium-1208\\chrome-win64\\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --start-maximized --user-data-dir=D:\\Quarter-4\\hackathon-0\\browser_data\\linkedin --remote-debugging-pipe about:blank\n  - <launched> pid=12772\n  - [pid=12772] <gracefully close start>\n  - [pid=12772] <kill>\n  - [pid=12772] <will force kill>\n  - [pid=12772] taskkill stderr: ERROR: The process \"12772\" not found.\n  - [pid=12772] <process did exit: exitCode=21, signal=null>\n  - [pid=12772] starting temporary directories cleanup\n  - [pid=12772] finished temporary directories cleanup\n  - [pid=12772] <gracefully close end>\n",
+    "content_length": 807
+  },
+  {
+    "timestamp": "2026-03-15T09:16:04Z",
+    "source_file": "auto_post_instagram_ai_neural_network.txt",
+    "source_folder": "Needs_Action",
+    "platform": "linkedin",
+    "success": false,
+    "message": "Please log in to LinkedIn",
+    "error": "Not logged in",
+    "content_length": 807
+  },
+  {
+    "timestamp": "2026-03-15T09:17:52Z",
+    "source_file": "instagram_ai_neural_network.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": false,
+    "message": "Instagram requires an image for posts",
+    "error": "Image required",
+    "content_length": 522
+  },
+  {
+    "timestamp": "2026-03-15T09:18:23Z",
+    "source_file": "auto_post_instagram_ai_neural_network.txt",
+    "source_folder": "Needs_Action",
+    "platform": "linkedin",
+    "success": false,
+    "message": "Error: Locator.click: Target page, context or browser has been closed\nCall log:\n  - waiting for locator(\"div[role=\\\"textbox\\\"]\").first\n",
+    "error": "Locator.click: Target page, context or browser has been closed\nCall log:\n  - waiting for locator(\"div[role=\\\"textbox\\\"]\").first\n",
+    "content_length": 807
+  },
+  {
+    "timestamp": "2026-03-15T09:19:48Z",
+    "source_file": "instagram_ai_neural_network.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": false,
+    "message": "Instagram requires an image for posts",
+    "error": "Image required",
+    "content_length": 522
+  },
+  {
+    "timestamp": "2026-03-15T09:43:00Z",
+    "source_file": "auto_post_instagram_ai_neural_network.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": false,
+    "message": "Instagram requires an image for posts",
+    "error": "Image required",
+    "content_length": 807
+  },
+  {
+    "timestamp": "2026-03-15T09:43:30Z",
+    "source_file": "instagram_ai_neural_network.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": false,
+    "message": "Instagram requires an image for posts",
+    "error": "Image required",
+    "content_length": 522
+  },
+  {
+    "timestamp": "2026-03-15T09:45:26Z",
+    "source_file": "auto_post_instagram_ai_neural_network.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": false,
+    "message": "Instagram requires an image for posts",
+    "error": "Image required",
+    "content_length": 807
+  },
+  {
+    "timestamp": "2026-03-15T09:52:19Z",
+    "source_file": "auto_post_instagram_ai_neural_network.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": true,
+    "message": "Post published successfully",
+    "error": null,
+    "content_length": 807
+  },
+  {
+    "timestamp": "2026-03-15T10:06:18Z",
+    "source_file": "auto_post_instagram_ai_neural_network.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": true,
+    "message": "Post published successfully",
+    "error": null,
+    "content_length": 807
+  },
+  {
+    "timestamp": "2026-03-15T10:21:09Z",
+    "source_file": "auto_post_instagram_ai_neural_network.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": true,
+    "message": "Post published successfully",
+    "error": null,
+    "content_length": 807
+  },
+  {
+    "timestamp": "2026-03-15T10:33:25Z",
+    "source_file": "auto_post_instagram_ai_neural_network.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": true,
+    "message": "Post published successfully",
+    "error": null,
+    "content_length": 807
+  },
+  {
+    "timestamp": "2026-03-15T10:40:00Z",
+    "source_file": "auto_post_instagram_ai_neural_network.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": true,
+    "message": "Post published successfully",
+    "error": null,
+    "content_length": 807
+  },
+  {
+    "timestamp": "2026-03-15T10:52:07Z",
+    "source_file": "auto_post_instagram_ai_neural_network.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": true,
+    "message": "Post published successfully",
+    "error": null,
+    "content_length": 462
+  },
+  {
+    "timestamp": "2026-03-15T10:59:44Z",
+    "source_file": "auto_post_instagram_ai_neural_network.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": true,
+    "message": "Post published successfully",
+    "error": null,
+    "content_length": 462
+  },
+  {
+    "timestamp": "2026-03-15T11:04:33Z",
+    "source_file": "auto_post_instagram_neural_networks_test.txt",
+    "source_folder": "Needs_Action",
+    "platform": "linkedin",
+    "success": false,
+    "message": "Error: BrowserType.launch_persistent_context: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> C:\\Users\\HP\\AppData\\Local\\ms-playwright\\chromium-1208\\chrome-win64\\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --start-maximized --user-data-dir=D:\\Quarter-4\\hackathon-0\\browser_data\\linkedin --remote-debugging-pipe about:blank\n<launched> pid=15424\nCall log:\n  - <launching> C:\\Users\\HP\\AppData\\Local\\ms-playwright\\chromium-1208\\chrome-win64\\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --start-maximized --user-data-dir=D:\\Quarter-4\\hackathon-0\\browser_data\\linkedin --remote-debugging-pipe about:blank\n  - <launched> pid=15424\n  - [pid=15424] <gracefully close start>\n  - [pid=15424] <kill>\n  - [pid=15424] <will force kill>\n  - [pid=15424] taskkill stderr: ERROR: The process \"15424\" not found.\n  - [pid=15424] <process did exit: exitCode=21, signal=null>\n  - [pid=15424] starting temporary directories cleanup\n  - [pid=15424] finished temporary directories cleanup\n  - [pid=15424] <gracefully close end>\n",
+    "error": "BrowserType.launch_persistent_context: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> C:\\Users\\HP\\AppData\\Local\\ms-playwright\\chromium-1208\\chrome-win64\\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --start-maximized --user-data-dir=D:\\Quarter-4\\hackathon-0\\browser_data\\linkedin --remote-debugging-pipe about:blank\n<launched> pid=15424\nCall log:\n  - <launching> C:\\Users\\HP\\AppData\\Local\\ms-playwright\\chromium-1208\\chrome-win64\\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --start-maximized --user-data-dir=D:\\Quarter-4\\hackathon-0\\browser_data\\linkedin --remote-debugging-pipe about:blank\n  - <launched> pid=15424\n  - [pid=15424] <gracefully close start>\n  - [pid=15424] <kill>\n  - [pid=15424] <will force kill>\n  - [pid=15424] taskkill stderr: ERROR: The process \"15424\" not found.\n  - [pid=15424] <process did exit: exitCode=21, signal=null>\n  - [pid=15424] starting temporary directories cleanup\n  - [pid=15424] finished temporary directories cleanup\n  - [pid=15424] <gracefully close end>\n",
+    "content_length": 462
+  },
+  {
+    "timestamp": "2026-03-15T11:04:10Z",
+    "source_file": "auto_post_instagram_neural_networks_test.txt",
+    "source_folder": "Needs_Action",
+    "platform": "linkedin",
+    "success": false,
+    "message": "Error: Locator.type: Target page, context or browser has been closed\nCall log:\n  - waiting for locator(\"div[role=\\\"textbox\\\"]\").first\n",
+    "error": "Locator.type: Target page, context or browser has been closed\nCall log:\n  - waiting for locator(\"div[role=\\\"textbox\\\"]\").first\n",
+    "content_length": 462
+  },
+  {
+    "timestamp": "2026-03-15T11:06:02Z",
+    "source_file": "instagram_neural_networks_test.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": false,
+    "message": "Instagram requires an image for posts",
+    "error": "Image required",
+    "content_length": 177
+  },
+  {
+    "timestamp": "2026-03-15T11:06:33Z",
+    "source_file": "auto_post_instagram_neural_ai.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": false,
+    "message": "Error: BrowserType.launch_persistent_context: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> C:\\Users\\HP\\AppData\\Local\\ms-playwright\\chromium-1208\\chrome-win64\\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --start-maximized --user-data-dir=D:\\Quarter-4\\hackathon-0\\browser_data\\instagram --remote-debugging-pipe about:blank\n<launched> pid=18268\nCall log:\n  - <launching> C:\\Users\\HP\\AppData\\Local\\ms-playwright\\chromium-1208\\chrome-win64\\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --start-maximized --user-data-dir=D:\\Quarter-4\\hackathon-0\\browser_data\\instagram --remote-debugging-pipe about:blank\n  - <launched> pid=18268\n  - [pid=18268] <gracefully close start>\n  - [pid=18268] <kill>\n  - [pid=18268] <will force kill>\n  - [pid=18268] taskkill stderr: ERROR: The process \"18268\" not found.\n  - [pid=18268] <process did exit: exitCode=21, signal=null>\n  - [pid=18268] starting temporary directories cleanup\n  - [pid=18268] finished temporary directories cleanup\n  - [pid=18268] <gracefully close end>\n",
+    "error": "BrowserType.launch_persistent_context: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> C:\\Users\\HP\\AppData\\Local\\ms-playwright\\chromium-1208\\chrome-win64\\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --start-maximized --user-data-dir=D:\\Quarter-4\\hackathon-0\\browser_data\\instagram --remote-debugging-pipe about:blank\n<launched> pid=18268\nCall log:\n  - <launching> C:\\Users\\HP\\AppData\\Local\\ms-playwright\\chromium-1208\\chrome-win64\\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --start-maximized --user-data-dir=D:\\Quarter-4\\hackathon-0\\browser_data\\instagram --remote-debugging-pipe about:blank\n  - <launched> pid=18268\n  - [pid=18268] <gracefully close start>\n  - [pid=18268] <kill>\n  - [pid=18268] <will force kill>\n  - [pid=18268] taskkill stderr: ERROR: The process \"18268\" not found.\n  - [pid=18268] <process did exit: exitCode=21, signal=null>\n  - [pid=18268] starting temporary directories cleanup\n  - [pid=18268] finished temporary directories cleanup\n  - [pid=18268] <gracefully close end>\n",
+    "content_length": 177
+  },
+  {
+    "timestamp": "2026-03-15T11:07:06Z",
+    "source_file": "instagram_neural_ai.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": false,
+    "message": "Instagram requires an image for posts",
+    "error": "Image required",
+    "content_length": 177
+  },
+  {
+    "timestamp": "2026-03-15T11:06:06Z",
+    "source_file": "auto_post_instagram_neural_ai.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": false,
+    "message": "Error: Locator.type: Target page, context or browser has been closed\nCall log:\n  - waiting for locator(\"div[contenteditable=\\\"true\\\"][aria-label*=\\\"caption\\\"]\").first\n",
+    "error": "Locator.type: Target page, context or browser has been closed\nCall log:\n  - waiting for locator(\"div[contenteditable=\\\"true\\\"][aria-label*=\\\"caption\\\"]\").first\n",
+    "content_length": 177
+  },
+  {
+    "timestamp": "2026-03-15T11:07:53Z",
+    "source_file": "instagram_neural_ai.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": false,
+    "message": "Instagram requires an image for posts",
+    "error": "Image required",
+    "content_length": 177
+  },
+  {
+    "timestamp": "2026-03-15T11:08:24Z",
+    "source_file": "instagram_neural_networks_test.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": false,
+    "message": "Instagram requires an image for posts",
+    "error": "Image required",
+    "content_length": 177
+  },
+  {
+    "timestamp": "2026-03-15T11:07:54Z",
+    "source_file": "auto_post_instagram_neural_ai.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": false,
+    "message": "Could not verify post was published. Check Instagram manually.",
+    "error": "Post verification failed",
+    "content_length": 177
+  },
+  {
+    "timestamp": "2026-03-15T11:11:06Z",
+    "source_file": "instagram_neural_ai.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": false,
+    "message": "Instagram requires an image for posts",
+    "error": "Image required",
+    "content_length": 177
+  },
+  {
+    "timestamp": "2026-03-15T11:11:37Z",
+    "source_file": "instagram_neural_networks_test.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": false,
+    "message": "Instagram requires an image for posts",
+    "error": "Image required",
+    "content_length": 177
+  },
+  {
+    "timestamp": "2026-03-15T11:10:40Z",
+    "source_file": "auto_post_instagram_neural_ai.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": false,
+    "message": "Could not verify post was published. Check Instagram manually.",
+    "error": "Post verification failed",
+    "content_length": 177
+  },
+  {
+    "timestamp": "2026-03-15T11:14:23Z",
+    "source_file": "instagram_neural_ai.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": false,
+    "message": "Instagram requires an image for posts",
+    "error": "Image required",
+    "content_length": 177
+  },
+  {
+    "timestamp": "2026-03-15T11:14:53Z",
+    "source_file": "instagram_neural_networks_test.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": false,
+    "message": "Instagram requires an image for posts",
+    "error": "Image required",
+    "content_length": 177
+  },
+  {
+    "timestamp": "2026-03-15T11:16:11Z",
+    "source_file": "auto_post_instagram_neural_ai.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": false,
+    "message": "Could not verify post was published. Check Instagram manually.",
+    "error": "Post verification failed",
+    "content_length": 177
+  },
+  {
+    "timestamp": "2026-03-15T11:19:21Z",
+    "source_file": "instagram_neural_ai.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": false,
+    "message": "Instagram requires an image for posts",
+    "error": "Image required",
+    "content_length": 177
+  },
+  {
+    "timestamp": "2026-03-15T11:19:51Z",
+    "source_file": "instagram_neural_networks_test.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": false,
+    "message": "Instagram requires an image for posts",
+    "error": "Image required",
+    "content_length": 177
+  },
+  {
+    "timestamp": "2026-03-15T11:47:26Z",
+    "source_file": "auto_post_instagram_neural_ai.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": false,
+    "message": "Could not verify post was published. Check Instagram manually.",
+    "error": "Post verification failed",
+    "content_length": 177
+  },
+  {
+    "timestamp": "2026-03-15T11:50:34Z",
+    "source_file": "instagram_neural_ai.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": false,
+    "message": "Instagram requires an image for posts",
+    "error": "Image required",
+    "content_length": 177
+  },
+  {
+    "timestamp": "2026-03-15T11:51:04Z",
+    "source_file": "instagram_neural_networks_test.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": false,
+    "message": "Instagram requires an image for posts",
+    "error": "Image required",
+    "content_length": 177
+  },
+  {
+    "timestamp": "2026-03-15T13:22:58Z",
+    "source_file": "auto_post_facebook_ai_vs_human_future.txt",
+    "source_folder": "Needs_Action",
+    "platform": "facebook",
+    "success": true,
+    "message": "Post published successfully",
+    "error": null,
+    "content_length": 799
+  }
+]

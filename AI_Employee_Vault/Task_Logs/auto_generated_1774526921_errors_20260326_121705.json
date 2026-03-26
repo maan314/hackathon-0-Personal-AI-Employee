@@ -1,0 +1,12 @@
+{
+  "task_id": "auto_generated_1774526921",
+  "state": "errors",
+  "action": "file_moved",
+  "result": "success",
+  "timestamp": "2026-03-26T12:17:05.720388+00:00",
+  "details": {
+    "from": "AI_Employee_Vault/Needs_Action",
+    "to": "AI_Employee_Vault/Errors",
+    "filename": "auto_post_frontend_vs_ai_insta.txt"
+  }
+}

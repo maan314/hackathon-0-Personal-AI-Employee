@@ -1,0 +1,17 @@
+AUTO_POST: true
+PLATFORM: twitter
+TOPIC: AI and Frontend Jobs
+GENERATE_IMAGE: true
+IMAGE_PROMPT: Minimal frontend developer with AI assistant, modern UI concept, futuristic style
+SCHEDULE: immediate
+
+--- CORE MESSAGE ---
+
+AI isn’t replacing frontend devs.
+
+It’s upgrading them.
+
+Less coding.
+More building.
+
+#AI #Frontend #WebDev

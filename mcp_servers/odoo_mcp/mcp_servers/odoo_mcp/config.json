@@ -1,0 +1,7 @@
+{
+  "url": "http://localhost:8069",
+  "db": "odoo",
+  "username": "admin",
+  "password": "admin",
+  "note": "Update these values with your Odoo credentials"
+}

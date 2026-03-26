@@ -1,0 +1,24 @@
+AUTO_POST: true
+PLATFORM: linkedin
+TOPIC: Robotics and AI in 2026
+GENERATE_IMAGE: true
+IMAGE_PROMPT: Futuristic robots working alongside humans in a modern workspace, AI-powered machines assisting tasks, clean professional blue and purple tech environment
+SCHEDULE: immediate
+
+--- CORE MESSAGE ---
+
+Robotics + AI in 2026 is no longer science fiction.
+
+It’s reality.
+
+AI is becoming the brain.
+
+Robotics is becoming the body.
+
+Together, they are transforming industries, automating tasks, and enhancing human productivity.
+
+The future is not just digital.
+
+It’s physical + intelligent.
+
+#ArtificialIntelligence #Robotics #FutureOfWork #AI2026 #Innovation

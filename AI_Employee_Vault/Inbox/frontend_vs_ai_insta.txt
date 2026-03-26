@@ -1,0 +1,20 @@
+AUTO_POST: true
+PLATFORM: instagram
+TOPIC: AI and Frontend Future
+GENERATE_IMAGE: true
+IMAGE_PROMPT: Futuristic UI designer working with AI assistant, glowing interface, modern web design concept, neon tech style
+SCHEDULE: immediate
+
+--- CORE MESSAGE ---
+
+AI is changing frontend.
+
+Faster builds.  
+Smarter design.  
+Less repetitive work.  
+
+Not replacement.
+
+Evolution.
+
+#AI #Frontend #WebDev #FutureTech

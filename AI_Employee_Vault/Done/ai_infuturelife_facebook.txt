@@ -1,0 +1,20 @@
+AUTO_POST: true
+PLATFORM: facebook
+TOPIC: AI in Daily Life
+GENERATE_IMAGE: true
+IMAGE_PROMPT: Illustration of people using AI in everyday activities like home, work, and communication, futuristic but realistic environment
+SCHEDULE: immediate
+
+--- CORE MESSAGE ---
+
+In the future, AI will become part of everyday life.
+
+From helping with daily tasks to improving productivity, it will quietly support how we live and work.
+
+People will rely on intelligent systems without even thinking about it.
+
+AI will not feel like something separate.
+
+It will be part of normal life.
+
+#ArtificialIntelligence #FutureOfTechnology #AI

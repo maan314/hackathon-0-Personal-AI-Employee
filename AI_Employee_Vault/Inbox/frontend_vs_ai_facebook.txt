@@ -1,0 +1,20 @@
+AUTO_POST: true
+PLATFORM: facebook
+TOPIC: AI Impact on Frontend Jobs
+GENERATE_IMAGE: true
+IMAGE_PROMPT: Illustration of frontend developer working with AI tools, modern web interface design, futuristic environment
+SCHEDULE: immediate
+
+--- CORE MESSAGE ---
+
+Artificial Intelligence is changing frontend development.
+
+Developers can now build interfaces faster and automate repetitive tasks.
+
+This does not replace frontend jobs.
+
+It transforms them.
+
+The focus is shifting toward creativity, user experience, and smart system design.
+
+#ArtificialIntelligence #WebDevelopment #Frontend #Technology

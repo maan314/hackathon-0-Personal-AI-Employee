@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-02-24T19:11:05Z",
+  "action_type": "email_sent",
+  "actor": "ai_employee",
+  "target": "john.doe@testclient.com",
+  "parameters": {
+    "subject": "Invoice - Project Alpha Development",
+    "approval_file": "approval_request_invoice_20260224_191015.md",
+    "invoice_number": "INV-2026-001",
+    "amount": "$5,000.00",
+    "project": "Alpha Development",
+    "due_date": "March 15, 2026",
+    "mcp_server": "email-mcp (simulated)"
+  },
+  "result": "success",
+  "execution_time_seconds": 5,
+  "notes": "E2E test - Email sent successfully via simulated MCP server"
+}

@@ -1,0 +1,18 @@
+AUTO_POST: true
+PLATFORM: facebook
+TOPIC: Robotics and AI in Everyday Life
+GENERATE_IMAGE: true
+IMAGE_PROMPT: Illustration of robots helping humans in daily tasks powered by AI, futuristic environment, technology and human collaboration
+SCHEDULE: immediate
+
+--- CORE MESSAGE ---
+
+In 2026, robotics and AI are becoming part of everyday life.
+
+AI provides intelligence, while robots bring that intelligence into the physical world.
+
+From industries to daily tasks, this combination is making systems smarter and more efficient.
+
+The future will be shaped by machines that can think and act.
+
+#ArtificialIntelligence #Robotics #Technology #FutureOfWork

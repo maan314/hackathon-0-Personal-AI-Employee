@@ -1,0 +1,33 @@
+TASK_ID: auto_generated_1774514206
+TASK_TYPE: instagram_post
+PLATFORM: instagram
+ACTION: create_optimize_post_execute
+EXECUTE: true
+PRIORITY: medium
+BRAND_MODE: ai_engineer
+TONE: professional_insightful
+AUTO_OPTIMIZE: true
+ADD_HASHTAGS: true
+SCHEDULE: immediate
+CREATED_AT: 2026-03-26T08:36:46Z
+ORIGINAL_FILE: robotics_instagram.txt
+IMAGE_PATH: AI_Employee_Vault/Generated_Images\instagram_post_1774514206.png
+
+--- TOPIC ---
+Robotics and AI Future
+
+--- CORE MESSAGE ---
+
+AI is the brain.
+
+Robotics is the body.
+
+In 2026, they are working together.
+
+Smarter systems.
+Faster work.
+New possibilities.
+
+The future is already here.
+
+#AI #Robotics #FutureTech #Innovation #TechFuture

@@ -1,0 +1,46 @@
+[2026-03-15 09:05:45] [INSTAGRAM] instagram_post - failed | Error: Error during posting: Locator.click: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("button:has-text(\"Next\")").first
+
+[2026-03-15 09:09:13] [INSTAGRAM] instagram_post - failed | Error: Error during posting: [WinError 2] The system cannot find the file specified: 'AI_Employee_Vault/Generated_Images/linkedin_post_1773562359.png'
+[2026-03-15 09:14:22] [INSTAGRAM] instagram_post - failed | Error: Error during posting: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("textarea[aria-label*=\"caption\"]").first
+
+[2026-03-15 09:15:49] [INSTAGRAM] instagram_post - failed | Error: Error during posting: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("textarea[aria-label*=\"caption\"]").first
+
+[2026-03-15 10:44:51] [INSTAGRAM] instagram_post - failed | Error: Error during posting: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("textarea[aria-label*=\"caption\"]").first
+
+[2026-03-15 11:08:51] [INSTAGRAM] instagram_post - failed | Error: BrowserType.launch_persistent_context: Target page, context or browser has been closed
+Browser logs:
+
+<launching> C:\Users\HP\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --start-maximized --user-data-dir=D:\Quarter-4\hackathon-0\browser_data\instagram --remote-debugging-pipe about:blank
+<launched> pid=11972
+Call log:
+  - <launching> C:\Users\HP\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --start-maximized --user-data-dir=D:\Quarter-4\hackathon-0\browser_data\instagram --remote-debugging-pipe about:blank
+  - <launched> pid=11972
+  - [pid=11972] <gracefully close start>
+  - [pid=11972] <kill>
+  - [pid=11972] <will force kill>
+  - [pid=11972] taskkill stderr: ERROR: The process "11972" not found.
+  - [pid=11972] <process did exit: exitCode=21, signal=null>
+  - [pid=11972] starting temporary directories cleanup
+  - [pid=11972] finished temporary directories cleanup
+  - [pid=11972] <gracefully close end>
+
+[2026-03-15 12:03:08] [INSTAGRAM] instagram_post - failed | Error: Error during posting: Could not find Share button
+[2026-03-15 12:04:55] [INSTAGRAM] instagram_post - success
+[2026-03-15 12:09:07] [FACEBOOK] facebook_post - failed | Error: Post button not found
+[2026-03-15 12:10:14] [FACEBOOK] facebook_post - success
+[2026-03-15 12:12:28] [FACEBOOK] facebook_post - failed | Error: Post dialog did not close
+[2026-03-15 12:13:47] [FACEBOOK] facebook_post - success
+[2026-03-15 12:16:12] [TWITTER] twitter_post - success
+[2026-03-15 12:30:54] [TWITTER] twitter_post - success
+[2026-03-15 12:39:45] [FACEBOOK] facebook_post - success
+[2026-03-15 12:41:11] [TWITTER] twitter_post - success
+[2026-03-15 12:45:13] [TWITTER] twitter_post - success
+[2026-03-15 12:50:09] [TWITTER] twitter_post - failed | Error: Tweet post verification failed

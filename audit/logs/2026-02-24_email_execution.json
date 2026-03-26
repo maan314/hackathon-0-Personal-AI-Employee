@@ -1,0 +1,29 @@
+[
+  {
+    "timestamp": "2026-02-24T11:58:22Z",
+    "action_type": "email_execution_started",
+    "actor": "ai_employee",
+    "target": "client@example.com",
+    "parameters": {
+      "approval_file": "approval_request_20260224_115446.md",
+      "subject": "Invoice Request Response",
+      "approved_by": "human",
+      "approved_at": "2026-02-24T11:58:00Z"
+    },
+    "result": "in_progress",
+    "notes": "Email execution initiated after human approval"
+  },
+  {
+    "timestamp": "2026-02-24T11:58:26Z",
+    "action_type": "email_sent",
+    "actor": "ai_employee",
+    "target": "client@example.com",
+    "parameters": {
+      "subject": "Invoice Request Response",
+      "mcp_server": "email-mcp",
+      "delivery_status": "simulated_success"
+    },
+    "result": "success",
+    "notes": "Email sent successfully (simulated - MCP not configured)"
+  }
+]

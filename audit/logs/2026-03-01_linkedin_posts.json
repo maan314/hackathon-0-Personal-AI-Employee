@@ -1,0 +1,217 @@
+[
+  {
+    "timestamp": "2026-03-01T09:05:59Z",
+    "source_file": "linkedin_post_gold_tier_20260301.md",
+    "success": false,
+    "message": "Timeout waiting for page elements: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.linkedin.com/feed/\", waiting until \"networkidle\"\n",
+    "error": "Timeout: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.linkedin.com/feed/\", waiting until \"networkidle\"\n"
+  },
+  {
+    "timestamp": "2026-03-01T10:07:04Z",
+    "source_file": "linkedin_content_20260228_115151.txt",
+    "success": false,
+    "message": "User not logged into LinkedIn - please login manually",
+    "error": "Not logged in",
+    "content_length": 815,
+    "content_preview": "We cut operational costs by 40% in 90 days. No layoffs, no compromises. \ud83c\udfaf\n\nHere's the reality most f..."
+  },
+  {
+    "timestamp": "2026-03-01T10:07:49Z",
+    "source_file": "linkedin_content_20260228_115151.txt",
+    "success": false,
+    "message": "Timeout waiting for page elements: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.linkedin.com/feed/\", waiting until \"networkidle\"\n",
+    "error": "Timeout: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.linkedin.com/feed/\", waiting until \"networkidle\"\n",
+    "content_length": 815,
+    "content_preview": "We cut operational costs by 40% in 90 days. No layoffs, no compromises. \ud83c\udfaf\n\nHere's the reality most f..."
+  },
+  {
+    "timestamp": "2026-03-01T10:08:32Z",
+    "source_file": "linkedin_content_20260228_115151.txt",
+    "success": false,
+    "message": "User not logged into LinkedIn - please login manually",
+    "error": "Not logged in",
+    "content_length": 815,
+    "content_preview": "We cut operational costs by 40% in 90 days. No layoffs, no compromises. \ud83c\udfaf\n\nHere's the reality most f..."
+  },
+  {
+    "timestamp": "2026-03-01T10:08:59Z",
+    "source_file": "linkedin_content_20260228_115151.txt",
+    "success": false,
+    "message": "Timeout waiting for page elements: Page.wait_for_selector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator(\"button[aria-label*=\\\"Start a post\\\"]\") to be visible\n",
+    "error": "Timeout: Page.wait_for_selector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator(\"button[aria-label*=\\\"Start a post\\\"]\") to be visible\n",
+    "content_length": 815,
+    "content_preview": "We cut operational costs by 40% in 90 days. No layoffs, no compromises. \ud83c\udfaf\n\nHere's the reality most f..."
+  },
+  {
+    "timestamp": "2026-03-01T10:09:39Z",
+    "source_file": "linkedin_content_20260228_115151.txt",
+    "success": false,
+    "message": "Could not find \"Start a post\" button - check screenshot in debug_screenshots/",
+    "error": "Post button not found",
+    "content_length": 815,
+    "content_preview": "We cut operational costs by 40% in 90 days. No layoffs, no compromises. \ud83c\udfaf\n\nHere's the reality most f..."
+  },
+  {
+    "timestamp": "2026-03-01T10:11:12Z",
+    "source_file": "linkedin_content_20260228_115151.txt",
+    "success": false,
+    "message": "Could not find \"Start a post\" button - check screenshot in debug_screenshots/",
+    "error": "Post button not found",
+    "content_length": 815,
+    "content_preview": "We cut operational costs by 40% in 90 days. No layoffs, no compromises. \ud83c\udfaf\n\nHere's the reality most f..."
+  },
+  {
+    "timestamp": "2026-03-01T10:12:39Z",
+    "source_file": "linkedin_content_20260228_115151.txt",
+    "success": false,
+    "message": "User not logged into LinkedIn. Please log in manually in the browser window, then run the script again.",
+    "error": "Not logged in",
+    "content_length": 815,
+    "content_preview": "We cut operational costs by 40% in 90 days. No layoffs, no compromises. \ud83c\udfaf\n\nHere's the reality most f..."
+  },
+  {
+    "timestamp": "2026-03-01T10:14:08Z",
+    "source_file": "linkedin_content_20260228_115151.txt",
+    "success": false,
+    "message": "User not logged into LinkedIn. Please log in manually in the browser window, then run the script again.",
+    "error": "Not logged in",
+    "content_length": 815,
+    "content_preview": "We cut operational costs by 40% in 90 days. No layoffs, no compromises. \ud83c\udfaf\n\nHere's the reality most f..."
+  },
+  {
+    "timestamp": "2026-03-01T10:15:37Z",
+    "source_file": "linkedin_content_20260228_115151.txt",
+    "success": false,
+    "message": "User not logged into LinkedIn. Please log in manually in the browser window, then run the script again.",
+    "error": "Not logged in",
+    "content_length": 815,
+    "content_preview": "We cut operational costs by 40% in 90 days. No layoffs, no compromises. \ud83c\udfaf\n\nHere's the reality most f..."
+  },
+  {
+    "timestamp": "2026-03-01T10:17:32Z",
+    "source_file": "linkedin_content_20260228_115151.txt",
+    "success": false,
+    "message": "User not logged into LinkedIn. Please log in manually in the browser window, then run the script again.",
+    "error": "Not logged in",
+    "content_length": 815,
+    "content_preview": "We cut operational costs by 40% in 90 days. No layoffs, no compromises. \ud83c\udfaf\n\nHere's the reality most f..."
+  },
+  {
+    "timestamp": "2026-03-01T10:19:09Z",
+    "source_file": "linkedin_content_20260228_115151.txt",
+    "success": false,
+    "message": "User not logged into LinkedIn. Please log in manually in the browser window, then run the script again.",
+    "error": "Not logged in",
+    "content_length": 815,
+    "content_preview": "We cut operational costs by 40% in 90 days. No layoffs, no compromises. \ud83c\udfaf\n\nHere's the reality most f..."
+  },
+  {
+    "timestamp": "2026-03-01T10:24:24Z",
+    "source_file": "linkedin_content_20260228_115151.txt",
+    "success": false,
+    "message": "Could not find \"Start a post\" button - check screenshot in debug_screenshots/",
+    "error": "Post button not found",
+    "content_length": 815,
+    "content_preview": "We cut operational costs by 40% in 90 days. No layoffs, no compromises. \ud83c\udfaf\n\nHere's the reality most f..."
+  },
+  {
+    "timestamp": "2026-03-01T10:26:53Z",
+    "source_file": "linkedin_content_20260228_115151.txt",
+    "success": false,
+    "message": "Could not find \"Start a post\" button - check screenshot in debug_screenshots/",
+    "error": "Post button not found",
+    "content_length": 815,
+    "content_preview": "We cut operational costs by 40% in 90 days. No layoffs, no compromises. \ud83c\udfaf\n\nHere's the reality most f..."
+  },
+  {
+    "timestamp": "2026-03-01T10:29:57Z",
+    "source_file": "linkedin_content_20260228_115151.txt",
+    "success": false,
+    "message": "Unexpected error: Page.click: Object of type Locator is not JSON serializable",
+    "error": "Page.click: Object of type Locator is not JSON serializable",
+    "content_length": 815,
+    "content_preview": "We cut operational costs by 40% in 90 days. No layoffs, no compromises. \ud83c\udfaf\n\nHere's the reality most f..."
+  },
+  {
+    "timestamp": "2026-03-01T10:31:28Z",
+    "source_file": "linkedin_content_20260228_115151.txt",
+    "success": false,
+    "message": "Timeout waiting for page elements: Page.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"button[aria-label*=\\\"Post\\\"], button:has-text(\\\"Post\\\")\")\n    - locator resolved to 9 elements. Proceeding with the first one: <button type=\"button\" class=\"_17563ed1 f276fd26 _5d149fcd _2e6f1a84 f2741651 _3f61d253 _52d3c371 _44e18b41 _0755df26 _0ad6fea6 _655ffe61 fa04ee38 _0bc43754 _7087f134 e6426fa6\">\u2026</button>\n  - attempting click action\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    54 \u00d7 waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+    "error": "Timeout: Page.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"button[aria-label*=\\\"Post\\\"], button:has-text(\\\"Post\\\")\")\n    - locator resolved to 9 elements. Proceeding with the first one: <button type=\"button\" class=\"_17563ed1 f276fd26 _5d149fcd _2e6f1a84 f2741651 _3f61d253 _52d3c371 _44e18b41 _0755df26 _0ad6fea6 _655ffe61 fa04ee38 _0bc43754 _7087f134 e6426fa6\">\u2026</button>\n  - attempting click action\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    54 \u00d7 waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+    "content_length": 815,
+    "content_preview": "We cut operational costs by 40% in 90 days. No layoffs, no compromises. \ud83c\udfaf\n\nHere's the reality most f..."
+  },
+  {
+    "timestamp": "2026-03-01T10:35:56Z",
+    "source_file": "linkedin_content_20260228_115151.txt",
+    "success": false,
+    "message": "Timeout waiting for page elements: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"button:has-text(\\\"Post\\\")\").nth(1)\n    - locator resolved to <button type=\"button\" aria-expanded=\"false\" data-view-name=\"feed-share-button\" componentkey=\"5ab17052-6eaf-43f5-8e27-e3b57d668d6b\" class=\"_17563ed1 f276fd26 _5d149fcd _2e6f1a84 f2741651 _3f61d253 _52d3c371 _03402cca _0755df26 _0ad6fea6 _655ffe61 fa04ee38 _0bc43754\">\u2026</button>\n  - attempting click action\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div id=\"interop-outlet\" class=\"theme--light\" data-testid=\"interop-shadowdom\"></div> intercepts pointer events\n    - retrying click action\n    - waiting 20ms\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div id=\"interop-outlet\" class=\"theme--light\" data-testid=\"interop-shadowdom\"></div> intercepts pointer events\n    - retrying click action\n      - waiting 100ms\n    52 \u00d7 waiting for element to be visible, enabled and stable\n       - element is visible, enabled and stable\n       - scrolling into view if needed\n       - done scrolling\n       - <div id=\"interop-outlet\" class=\"theme--light\" data-testid=\"interop-shadowdom\"></div> intercepts pointer events\n     - retrying click action\n       - waiting 500ms\n",
+    "error": "Timeout: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"button:has-text(\\\"Post\\\")\").nth(1)\n    - locator resolved to <button type=\"button\" aria-expanded=\"false\" data-view-name=\"feed-share-button\" componentkey=\"5ab17052-6eaf-43f5-8e27-e3b57d668d6b\" class=\"_17563ed1 f276fd26 _5d149fcd _2e6f1a84 f2741651 _3f61d253 _52d3c371 _03402cca _0755df26 _0ad6fea6 _655ffe61 fa04ee38 _0bc43754\">\u2026</button>\n  - attempting click action\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div id=\"interop-outlet\" class=\"theme--light\" data-testid=\"interop-shadowdom\"></div> intercepts pointer events\n    - retrying click action\n    - waiting 20ms\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div id=\"interop-outlet\" class=\"theme--light\" data-testid=\"interop-shadowdom\"></div> intercepts pointer events\n    - retrying click action\n      - waiting 100ms\n    52 \u00d7 waiting for element to be visible, enabled and stable\n       - element is visible, enabled and stable\n       - scrolling into view if needed\n       - done scrolling\n       - <div id=\"interop-outlet\" class=\"theme--light\" data-testid=\"interop-shadowdom\"></div> intercepts pointer events\n     - retrying click action\n       - waiting 500ms\n",
+    "content_length": 815,
+    "content_preview": "We cut operational costs by 40% in 90 days. No layoffs, no compromises. \ud83c\udfaf\n\nHere's the reality most f..."
+  },
+  {
+    "timestamp": "2026-03-01T10:40:19Z",
+    "source_file": "linkedin_content_20260228_115151.txt",
+    "success": false,
+    "message": "Timeout waiting for page elements: Timeout 10000ms exceeded.",
+    "error": "Timeout: Timeout 10000ms exceeded.",
+    "content_length": 815,
+    "content_preview": "We cut operational costs by 40% in 90 days. No layoffs, no compromises. \ud83c\udfaf\n\nHere's the reality most f..."
+  },
+  {
+    "timestamp": "2026-03-01T10:44:42Z",
+    "source_file": "linkedin_content_20260228_115151.txt",
+    "success": false,
+    "message": "Unexpected error: name 'save_screenshot' is not defined",
+    "error": "name 'save_screenshot' is not defined",
+    "content_length": 815,
+    "content_preview": "We cut operational costs by 40% in 90 days. No layoffs, no compromises. \ud83c\udfaf\n\nHere's the reality most f..."
+  },
+  {
+    "timestamp": "2026-03-01T10:49:05Z",
+    "source_file": "linkedin_content_20260228_115151.txt",
+    "success": true,
+    "message": "Post published successfully",
+    "error": null,
+    "content_length": 815,
+    "content_preview": "We cut operational costs by 40% in 90 days. No layoffs, no compromises. \ud83c\udfaf\n\nHere's the reality most f..."
+  },
+  {
+    "timestamp": "2026-03-01T11:39:40Z",
+    "source_file": "linkedin_content_20260228_115151.txt",
+    "success": false,
+    "message": "User not logged into LinkedIn. Please log in manually in the browser window, then run the script again.",
+    "error": "Not logged in"
+  },
+  {
+    "timestamp": "2026-03-01T11:47:21Z",
+    "source_file": "linkedin_content_20260228_115151.txt",
+    "success": false,
+    "message": "User not logged into LinkedIn. Please log in manually in the browser window, then run the script again.",
+    "error": "Not logged in"
+  },
+  {
+    "timestamp": "2026-03-01T11:49:10Z",
+    "source_file": "linkedin_content_20260228_115151.txt",
+    "success": false,
+    "message": "Could not find \"Start a post\" button - check screenshot in debug_screenshots/",
+    "error": "Post button not found"
+  },
+  {
+    "timestamp": "2026-03-01T11:50:19Z",
+    "source_file": "linkedin_content_20260228_115151.txt",
+    "success": true,
+    "message": "Post published successfully",
+    "error": null
+  },
+  {
+    "timestamp": "2026-03-01T12:20:47Z",
+    "source_file": "linkedin_content_gold_tier_2026.txt",
+    "success": true,
+    "message": "Post published successfully",
+    "error": null,
+    "content_length": 994,
+    "content_preview": "I have officially completed the Gold Tier of the Personal AI Employee Hackathon.\n\nGold Tier represen..."
+  }
+]

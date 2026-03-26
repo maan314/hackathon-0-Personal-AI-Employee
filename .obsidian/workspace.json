@@ -1,0 +1,231 @@
+{
+  "main": {
+    "id": "a8d74b911fca8192",
+    "type": "split",
+    "children": [
+      {
+        "id": "6fd85de1b8581541",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c377933bfc01f26b",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "9ae43099aa461825",
+    "type": "split",
+    "children": [
+      {
+        "id": "ec81cab9f884d712",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cbbe2349d1575ede",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "6d4912da7c67d3ab",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "35b8d6bba4ce4b0f",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "2ab8cf9bfc047c3f",
+    "type": "split",
+    "children": [
+      {
+        "id": "c2d807136e37de98",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "28e1891fd3ac438a",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "AI_Employee_Vault/Dashboard.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Dashboard"
+            }
+          },
+          {
+            "id": "5f907c053b8e832d",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "AI_Employee_Vault/Dashboard.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Dashboard"
+            }
+          },
+          {
+            "id": "19c6ae6e62ec5fc9",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "0cf883461567d8bd",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "783dd3917c24c28f",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "AI_Employee_Vault/Dashboard.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Dashboard"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "cbbe2349d1575ede",
+  "lastOpenFiles": [
+    "browser_data/linkedin/Default/b5394e75-8616-4018-89a0-d1ad3f691335.tmp",
+    "browser_data/linkedin/Default/64723e80-f4a0-4597-868a-ebf30b641e10.tmp",
+    "browser_data/linkedin/Default/85479607-bebb-4e20-8424-35cb79ed0b7c.tmp",
+    "browser_data/linkedin/Default/Code Cache/js/d129a7dbadffcc79_0",
+    "debug_screenshots/after_nav_2026-03-15_1773566314.png",
+    "browser_data/linkedin/Default/Cache/Cache_Data/f_000158",
+    "browser_data/linkedin/Default/Cache/Cache_Data/f_000157",
+    "browser_data/linkedin/Default/Cache/Cache_Data/f_000156",
+    "browser_data/linkedin/Default/blob_storage/4f05c04f-41d8-432e-82ea-965cc6156893",
+    "browser_data/linkedin/Default/Code Cache/js/788e969001633c72_0",
+    "browser_data/linkedin/Default/Sessions/Tabs_13418039907579397",
+    "browser_data/linkedin/Default/Sessions/Session_13418039907341073",
+    "AI_Employee_Vault/Needs_Action/metadata_instagram_ai_neural_network.txt.md",
+    "debug_screenshots/instagram_after_post_1773566149.png",
+    "debug_screenshots/instagram_posting_error_1773566149.png",
+    "debug_screenshots/instagram_after_upload_1773566111.png",
+    "debug_screenshots/instagram_after_nav_1773566095.png",
+    "debug_screenshots/instagram_after_post_1773566064.png",
+    "debug_screenshots/instagram_posting_error_1773566062.png",
+    "debug_screenshots/instagram_after_upload_1773566013.png",
+    "debug_screenshots/instagram_after_nav_1773565991.png",
+    "AI_Employee_Vault/Generated_Images/instagram_neural_networks.png",
+    "AI_Employee_Vault/Needs_Action/metadata_2026-02-LinkedIn-Silver.md",
+    "AI_Employee_Vault/Needs_Action/metadata_2026-02-LinkedIn-Silver.txt.md",
+    "Plans/Done/Plan_linkedin_lead_20260224_125235.md",
+    "AI_Employee_Vault/Done/approval_request_20260224_115446.md",
+    "AI_Employee_Vault/Done/approval_request_linkedin_Test_Lead_20260224_191715.md",
+    "AI_Employee_Vault/Done/approval_request_linkedin_20260224_190122.md",
+    "AI_Employee_Vault/Done/approval_request_linkedin_20260224_122415.md",
+    "AI_Employee_Vault/Done/approval_request_invoice_20260224_191015.md",
+    "AI_Employee_Vault/Needs_Action/TEST_LINKEDIN.md.md",
+    "AI_Employee_Vault/Approved/approval_request_linkedin_Test_Lead_20260224_191715.md",
+    "AI_Employee_Vault/Needs_Approval/TEST_LINKEDIN.md.md",
+    "AI_Employee_Vault/Needs_Approval/approval_request_linkedin_Test_Lead_20260224_191715.md",
+    "Plans/Plan_linkedin_lead_Test_Lead_20260224_191645.md",
+    "AI_Employee_Vault/Approved/approval_request_invoice_20260224_191015.md",
+    "AI_Employee_Vault/Needs_Approval/approval_request_invoice_20260224_191015.md",
+    "Plans/Plan_invoice_20260224_190945.md",
+    "Plans/Plan_linkedin_content_20260224_190106.md",
+    "AI_Employee_Vault/Needs_Approval/approval_request_linkedin_20260224_190122.md",
+    "AI_Employee_Vault/Approved/approval_request_linkedin_20260224_190122.md",
+    "Plans/Plan_execution_2026-02-24T11-31-54Z.md",
+    "Plans/Done/Plan_linkedin_post_20260224_122355.md",
+    "Plans/Plan_execution_2026-02-24T11-32-05Z.md",
+    "Plans/Plan_execution_2026-02-24T11-32-14Z.md",
+    "Plans/Plan_execution_2026-02-24T11-32-24Z.md"
+  ]
+}

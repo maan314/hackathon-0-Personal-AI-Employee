@@ -1,0 +1,94 @@
+=== AUTO-POST WITH IMAGE GENERATION TEMPLATE ===
+
+This template shows how to create LinkedIn posts with AI-generated images.
+
+# OPTION 1: Immediate Post with Auto-Generated Image
+AUTO_POST: true
+TOPIC: AI Agents in Software Development
+GENERATE_IMAGE: true
+SCHEDULE: immediate
+
+# OPTION 2: Scheduled Post with Custom Image Prompt
+AUTO_POST: true
+TOPIC: The Future of Autonomous Systems
+GENERATE_IMAGE: true
+IMAGE_PROMPT: Futuristic illustration of AI robots collaborating, professional tech style, blue and purple gradient
+SCHEDULE: 2026-03-20 14:30
+
+# OPTION 3: Post with Custom Content and Image
+AUTO_POST: true
+TOPIC: Building AI Employees
+GENERATE_IMAGE: true
+IMAGE_PROMPT: Modern office with AI assistants helping humans, clean minimalist design, tech-focused
+SCHEDULE: immediate
+
+--- CORE MESSAGE ---
+
+AI automation is reshaping how we approach work.
+
+We're moving from manual execution to intelligent orchestration.
+
+The role of developers is evolving:
+• Less time writing repetitive code
+• More time designing intelligent systems
+• Focus on architecture and strategy
+
+This isn't about replacing humans.
+
+It's about amplifying human capability with AI agents.
+
+The future belongs to those who can orchestrate AI systems effectively.
+
+---
+
+# OPTION 4: Natural Language Date with Image
+AUTO_POST: true
+TOPIC: Machine Learning Best Practices
+GENERATE_IMAGE: true
+IMAGE_PROMPT: Abstract visualization of machine learning algorithms, colorful data flow, professional illustration
+POST_DATE: March 30, 2026
+POST_TIME: 3:00 PM
+
+=== IMAGE GENERATION TIPS ===
+
+1. Be specific in IMAGE_PROMPT for better results
+2. Include style keywords: "professional", "minimalist", "modern", "tech-focused"
+3. Mention colors if you have brand preferences
+4. Specify the mood: "futuristic", "clean", "vibrant", "corporate"
+5. Images are 1792x1024 (landscape) - perfect for LinkedIn
+
+Example prompts:
+- "Professional tech illustration showing AI workflow automation, clean design, blue theme"
+- "Modern developer workspace with AI assistance, minimalist style, purple and white colors"
+- "Futuristic AI system architecture diagram, professional tech illustration, gradient background"
+- "Abstract representation of machine learning, colorful data visualization, modern design"
+
+=== REQUIREMENTS ===
+
+To use image generation:
+1. Set OPENAI_API_KEY environment variable
+2. Ensure you have OpenAI API credits
+3. Cost: ~$0.04 per image with DALL-E 3
+
+Without API key:
+- System will create text overlay images (free fallback)
+- Still looks professional for LinkedIn
+
+=== INSTRUCTIONS ===
+
+1. Copy this template
+2. Fill in your TOPIC
+3. Add GENERATE_IMAGE: true
+4. Optionally customize IMAGE_PROMPT
+5. Choose a SCHEDULE option
+6. Optionally add custom content in CORE MESSAGE
+7. Drop the file in AI_Employee_Vault/Inbox/
+8. The system will:
+   - Generate AI image using DALL-E 3
+   - Auto-generate engaging LinkedIn content
+   - Add relevant hashtags
+   - Schedule or post immediately
+   - Upload image with post to LinkedIn
+   - Track and log everything
+
+=== END OF TEMPLATE ===

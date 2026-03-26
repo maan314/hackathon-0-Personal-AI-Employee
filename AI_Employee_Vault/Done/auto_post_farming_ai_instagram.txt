@@ -1,0 +1,32 @@
+TASK_ID: auto_generated_1774514662
+TASK_TYPE: instagram_post
+PLATFORM: instagram
+ACTION: create_optimize_post_execute
+EXECUTE: true
+PRIORITY: medium
+BRAND_MODE: ai_engineer
+TONE: professional_insightful
+AUTO_OPTIMIZE: true
+ADD_HASHTAGS: true
+SCHEDULE: immediate
+CREATED_AT: 2026-03-26T08:44:22Z
+ORIGINAL_FILE: farming_ai_instagram.txt
+IMAGE_PATH: AI_Employee_Vault/Generated_Images\instagram_post_1774514662.png
+
+--- TOPIC ---
+AI in Farming
+
+--- CORE MESSAGE ---
+
+Farming is getting smarter.
+
+AI is helping grow better crops.
+
+Drones, data, and automation are changing agriculture.
+
+Less guesswork.
+More precision.
+
+The future of farming is intelligent.
+
+#AI #SmartFarming #AgriTech #FutureTech #Innovation

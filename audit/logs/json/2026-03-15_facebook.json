@@ -1,0 +1,52 @@
+[
+  {
+    "timestamp": "2026-03-15T12:09:07Z",
+    "action": "facebook_post",
+    "platform": "facebook",
+    "status": "failed",
+    "details": {
+      "content_preview": "The brain inspired the future of AI.\n\nNeural Networks are the technology behind modern artificial in"
+    },
+    "error": "Post button not found"
+  },
+  {
+    "timestamp": "2026-03-15T12:10:14Z",
+    "action": "facebook_post",
+    "platform": "facebook",
+    "status": "success",
+    "details": {
+      "content_preview": "The brain inspired the future of AI.\n\nNeural Networks are the technology behind modern artificial in"
+    },
+    "error": null
+  },
+  {
+    "timestamp": "2026-03-15T12:12:28Z",
+    "action": "facebook_post",
+    "platform": "facebook",
+    "status": "failed",
+    "details": {
+      "content_preview": "The brain inspired the future of AI.\n\nNeural Networks are the technology behind modern artificial in"
+    },
+    "error": "Post dialog did not close"
+  },
+  {
+    "timestamp": "2026-03-15T12:13:47Z",
+    "action": "facebook_post",
+    "platform": "facebook",
+    "status": "success",
+    "details": {
+      "content_preview": "The brain inspired the future of AI.\n\nNeural Networks are the technology behind modern artificial in"
+    },
+    "error": null
+  },
+  {
+    "timestamp": "2026-03-15T12:39:45Z",
+    "action": "facebook_post",
+    "platform": "facebook",
+    "status": "success",
+    "details": {
+      "content_preview": "Test post from AI Employee system! \ud83e\udd16\n\n#AI #Automation #Testing"
+    },
+    "error": null
+  }
+]

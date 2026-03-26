@@ -1,0 +1,22 @@
+AUTO_POST: true
+PLATFORM: instagram
+TOPIC: Robotics and AI Future
+GENERATE_IMAGE: true
+IMAGE_PROMPT: Futuristic humanoid robot interacting with human in neon tech environment, glowing AI elements, modern minimal aesthetic
+SCHEDULE: immediate
+
+--- CORE MESSAGE ---
+
+AI is the brain.
+
+Robotics is the body.
+
+In 2026, they are working together.
+
+Smarter systems.
+Faster work.
+New possibilities.
+
+The future is already here.
+
+#AI #Robotics #FutureTech #Innovation #TechFuture

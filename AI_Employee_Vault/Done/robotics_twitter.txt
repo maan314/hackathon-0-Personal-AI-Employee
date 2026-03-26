@@ -1,0 +1,20 @@
+AUTO_POST: true
+PLATFORM: twitter
+TOPIC: AI and Robotics 2026
+GENERATE_IMAGE: true
+IMAGE_PROMPT: Minimal futuristic robot with AI glowing circuits representing intelligence and automation, modern tech style
+SCHEDULE: immediate
+
+--- CORE MESSAGE ---
+
+AI = the brain  
+Robotics = the body  
+
+In 2026, they work together.
+
+Smarter systems.
+Real-world impact.
+
+The future is intelligent machines.
+
+#AI #Robotics #FutureTech

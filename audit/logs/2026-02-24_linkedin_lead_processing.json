@@ -1,0 +1,30 @@
+[
+  {
+    "timestamp": "2026-02-24T12:52:35Z",
+    "action_type": "linkedin_lead_classified",
+    "actor": "ai_employee",
+    "target": "Ahmed Khan",
+    "parameters": {
+      "classification": "Potential Lead",
+      "lead_score": 8,
+      "profile_url": "https://linkedin.com/in/test",
+      "plan_file": "Plans/Plan_linkedin_lead_20260224_125235.md"
+    },
+    "result": "success",
+    "notes": "Classified as warm lead - startup looking for AI automation"
+  },
+  {
+    "timestamp": "2026-02-24T12:52:47Z",
+    "action_type": "linkedin_reply_approval_requested",
+    "actor": "ai_employee",
+    "target": "Ahmed Khan",
+    "parameters": {
+      "approval_file": "AI_Employee_Vault/Needs_Approval/linkedin_reply_Ahmed_Khan_20260224_125247.md",
+      "lead_score": 8,
+      "reply_length": 456,
+      "policy_compliant": true
+    },
+    "result": "pending",
+    "notes": "Waiting for human approval - follows all LinkedIn Lead Policy requirements"
+  }
+]

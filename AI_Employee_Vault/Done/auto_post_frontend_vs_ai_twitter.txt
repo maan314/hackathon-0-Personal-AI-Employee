@@ -1,0 +1,29 @@
+STATUS: COMPLETED
+TASK_ID: auto_generated_1774526921
+TASK_TYPE: twitter_post
+PLATFORM: twitter
+ACTION: create_optimize_post_execute
+EXECUTE: true
+PRIORITY: medium
+BRAND_MODE: ai_engineer
+TONE: professional_insightful
+AUTO_OPTIMIZE: true
+ADD_HASHTAGS: true
+SCHEDULE: immediate
+CREATED_AT: 2026-03-26T12:08:41Z
+ORIGINAL_FILE: frontend_vs_ai_twitter.txt
+IMAGE_PATH: AI_Employee_Vault/Generated_Images\twitter_post_1774526921.png
+
+--- TOPIC ---
+AI and Frontend Jobs
+
+--- CORE MESSAGE ---
+
+AI isn’t replacing frontend devs.
+
+It’s upgrading them.
+
+Less coding.
+More building.
+
+#AI #Frontend #WebDev

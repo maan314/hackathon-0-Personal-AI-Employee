@@ -1,0 +1,20 @@
+AUTO_POST: true
+PLATFORM: facebook
+TOPIC: AI and Productivity
+GENERATE_IMAGE: true
+IMAGE_PROMPT: Modern workspace with human using AI assistant on computer, clean setup, futuristic digital interface, productivity concept
+SCHEDULE: immediate
+
+--- CORE MESSAGE ---
+
+AI is changing how we work every day.
+
+Tasks that once took hours can now be done in minutes.
+
+It’s not about working harder anymore.
+
+It’s about working smarter with the right tools.
+
+The future of productivity is human + AI.
+
+#ArtificialIntelligence #Productivity #FutureOfWork

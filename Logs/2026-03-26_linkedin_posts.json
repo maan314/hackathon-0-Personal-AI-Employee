@@ -1,0 +1,502 @@
+[
+  {
+    "timestamp": "2026-03-26T05:42:49Z",
+    "source_file": "ai_human_facebook.txt",
+    "source_folder": "Needs_Action",
+    "platform": "facebook",
+    "success": true,
+    "message": "Post published successfully",
+    "error": null,
+    "content_length": 635
+  },
+  {
+    "timestamp": "2026-03-26T05:45:26Z",
+    "source_file": "ai_human_instagram.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": false,
+    "message": "Instagram requires an image for posts",
+    "error": "Image required",
+    "content_length": 207
+  },
+  {
+    "timestamp": "2026-03-26T05:45:57Z",
+    "source_file": "ai_human_linkedin.txt",
+    "source_folder": "Needs_Action",
+    "platform": "linkedin",
+    "success": true,
+    "message": "Post published successfully",
+    "error": null,
+    "content_length": 362
+  },
+  {
+    "timestamp": "2026-03-26T05:48:29Z",
+    "source_file": "ai_human_twitter.txt",
+    "source_folder": "Needs_Action",
+    "platform": "twitter",
+    "success": false,
+    "message": "Could not successfully click Post button",
+    "error": "Post button click failed",
+    "content_length": 146
+  },
+  {
+    "timestamp": "2026-03-26T05:50:34Z",
+    "source_file": "auto_post_ai_human_facebook.txt",
+    "source_folder": "Needs_Action",
+    "platform": "facebook",
+    "success": true,
+    "message": "Post published successfully",
+    "error": null,
+    "content_length": 635
+  },
+  {
+    "timestamp": "2026-03-26T05:53:34Z",
+    "source_file": "auto_post_ai_human_instagram.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": false,
+    "message": "Could not find file input after clicking Create: Locator.wait_for: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator(\"input[type=\\\"file\\\"]\").first\n",
+    "error": "File input not found",
+    "content_length": 207
+  },
+  {
+    "timestamp": "2026-03-26T05:54:40Z",
+    "source_file": "auto_post_ai_human_linkedin.txt",
+    "source_folder": "Needs_Action",
+    "platform": "linkedin",
+    "success": false,
+    "message": "Error: Locator.click: Target page, context or browser has been closed",
+    "error": "Locator.click: Target page, context or browser has been closed",
+    "content_length": 647
+  },
+  {
+    "timestamp": "2026-03-26T05:56:11Z",
+    "source_file": "auto_post_ai_human_twitter.txt",
+    "source_folder": "Needs_Action",
+    "platform": "twitter",
+    "success": false,
+    "message": "Could not successfully click Post button",
+    "error": "Post button click failed",
+    "content_length": 146
+  },
+  {
+    "timestamp": "2026-03-26T06:30:27Z",
+    "source_file": "ai_human_instagram.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": false,
+    "message": "Instagram requires an image for posts",
+    "error": "Image required",
+    "content_length": 207
+  },
+  {
+    "timestamp": "2026-03-26T06:30:57Z",
+    "source_file": "ai_human_twitter.txt",
+    "source_folder": "Needs_Action",
+    "platform": "twitter",
+    "success": false,
+    "message": "Could not successfully click Post button",
+    "error": "Post button click failed",
+    "content_length": 146
+  },
+  {
+    "timestamp": "2026-03-26T06:52:52Z",
+    "source_file": "ai_human_instagram.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": false,
+    "message": "Could not find file input after clicking Create: Locator.wait_for: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator(\"input[type=\\\"file\\\"]\").first\n    - waiting for\" https://www.instagram.com/accounts/password/reset/\" navigation to finish...\n    - navigated to \"https://www.instagram.com/accounts/password/reset/\"\n",
+    "error": "File input not found",
+    "content_length": 207
+  },
+  {
+    "timestamp": "2026-03-26T06:58:46Z",
+    "source_file": "ai_human_instagram.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": true,
+    "message": "Post published successfully",
+    "error": null,
+    "content_length": 207
+  },
+  {
+    "timestamp": "2026-03-26T07:02:06Z",
+    "source_file": "ai_human_twitter.txt",
+    "source_folder": "Needs_Action",
+    "platform": "twitter",
+    "success": false,
+    "message": "Could not successfully click Post button",
+    "error": "Post button click failed",
+    "content_length": 146
+  },
+  {
+    "timestamp": "2026-03-26T07:04:11Z",
+    "source_file": "ai_human_twitter.txt",
+    "source_folder": "Needs_Action",
+    "platform": "twitter",
+    "success": false,
+    "message": "Could not successfully click Post button",
+    "error": "Post button click failed",
+    "content_length": 146
+  },
+  {
+    "timestamp": "2026-03-26T07:06:16Z",
+    "source_file": "ai_human_twitter.txt",
+    "source_folder": "Needs_Action",
+    "platform": "twitter",
+    "success": false,
+    "message": "Could not successfully click Post button",
+    "error": "Post button click failed",
+    "content_length": 146
+  },
+  {
+    "timestamp": "2026-03-26T07:08:18Z",
+    "source_file": "ai_human_twitter.txt",
+    "source_folder": "Needs_Action",
+    "platform": "twitter",
+    "success": false,
+    "message": "Could not successfully click Post button",
+    "error": "Post button click failed",
+    "content_length": 146
+  },
+  {
+    "timestamp": "2026-03-26T07:10:22Z",
+    "source_file": "ai_human_twitter.txt",
+    "source_folder": "Needs_Action",
+    "platform": "twitter",
+    "success": false,
+    "message": "Could not successfully click Post button",
+    "error": "Post button click failed",
+    "content_length": 146
+  },
+  {
+    "timestamp": "2026-03-26T07:12:29Z",
+    "source_file": "ai_human_twitter.txt",
+    "source_folder": "Needs_Action",
+    "platform": "twitter",
+    "success": false,
+    "message": "Could not successfully click Post button",
+    "error": "Post button click failed",
+    "content_length": 146
+  },
+  {
+    "timestamp": "2026-03-26T07:14:13Z",
+    "source_file": "ai_human_twitter.txt",
+    "source_folder": "Needs_Action",
+    "platform": "twitter",
+    "success": false,
+    "message": "Could not successfully click Post button",
+    "error": "Post button click failed",
+    "content_length": 146
+  },
+  {
+    "timestamp": "2026-03-26T07:29:03Z",
+    "source_file": "auto_post_robotics_facebook.txt",
+    "source_folder": "Needs_Action",
+    "platform": "facebook",
+    "success": true,
+    "message": "Post published successfully",
+    "error": null,
+    "content_length": 654
+  },
+  {
+    "timestamp": "2026-03-26T07:31:30Z",
+    "source_file": "auto_post_robotics_instagram.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": true,
+    "message": "Post published successfully",
+    "error": null,
+    "content_length": 206
+  },
+  {
+    "timestamp": "2026-03-26T07:34:49Z",
+    "source_file": "auto_post_robotics_linkedin.txt",
+    "source_folder": "Needs_Action",
+    "platform": "linkedin",
+    "success": true,
+    "message": "Post published successfully",
+    "error": null,
+    "content_length": 639
+  },
+  {
+    "timestamp": "2026-03-26T07:38:42Z",
+    "source_file": "auto_post_robotics_twitter.txt",
+    "source_folder": "Needs_Action",
+    "platform": "twitter",
+    "success": false,
+    "message": "Could not successfully click Post button",
+    "error": "Post button click failed",
+    "content_length": 165
+  },
+  {
+    "timestamp": "2026-03-26T07:40:25Z",
+    "source_file": "robotics_twitter.txt",
+    "source_folder": "Needs_Action",
+    "platform": "twitter",
+    "success": false,
+    "message": "Could not successfully click Post button",
+    "error": "Post button click failed",
+    "content_length": 165
+  },
+  {
+    "timestamp": "2026-03-26T07:42:21Z",
+    "source_file": "auto_post_robotics_twitter.txt",
+    "source_folder": "Needs_Action",
+    "platform": "twitter",
+    "success": false,
+    "message": "Could not successfully click Post button",
+    "error": "Post button click failed",
+    "content_length": 165
+  },
+  {
+    "timestamp": "2026-03-26T07:44:12Z",
+    "source_file": "robotics_twitter.txt",
+    "source_folder": "Needs_Action",
+    "platform": "twitter",
+    "success": false,
+    "message": "Could not successfully click Post button",
+    "error": "Post button click failed",
+    "content_length": 165
+  },
+  {
+    "timestamp": "2026-03-26T07:45:56Z",
+    "source_file": "auto_post_robotics_twitter.txt",
+    "source_folder": "Needs_Action",
+    "platform": "twitter",
+    "success": false,
+    "message": "Could not successfully click Post button",
+    "error": "Post button click failed",
+    "content_length": 165
+  },
+  {
+    "timestamp": "2026-03-26T07:47:38Z",
+    "source_file": "robotics_twitter.txt",
+    "source_folder": "Needs_Action",
+    "platform": "twitter",
+    "success": false,
+    "message": "Could not successfully click Post button",
+    "error": "Post button click failed",
+    "content_length": 165
+  },
+  {
+    "timestamp": "2026-03-26T07:49:23Z",
+    "source_file": "auto_post_robotics_twitter.txt",
+    "source_folder": "Needs_Action",
+    "platform": "twitter",
+    "success": false,
+    "message": "Could not successfully click Post button",
+    "error": "Post button click failed",
+    "content_length": 165
+  },
+  {
+    "timestamp": "2026-03-26T08:12:10Z",
+    "source_file": "auto_post_robotics_twitter.txt",
+    "source_folder": "Needs_Action",
+    "platform": "twitter",
+    "success": false,
+    "message": "Could not successfully click Post button (automated or manual)",
+    "error": "Post button click failed",
+    "content_length": 165
+  },
+  {
+    "timestamp": "2026-03-26T08:14:38Z",
+    "source_file": "robotics_twitter.txt",
+    "source_folder": "Needs_Action",
+    "platform": "twitter",
+    "success": false,
+    "message": "Could not successfully click Post button (automated or manual)",
+    "error": "Post button click failed",
+    "content_length": 165
+  },
+  {
+    "timestamp": "2026-03-26T08:17:19Z",
+    "source_file": "auto_post_robotics_twitter.txt",
+    "source_folder": "Needs_Action",
+    "platform": "twitter",
+    "success": false,
+    "message": "Could not successfully click Post button (automated or manual)",
+    "error": "Post button click failed",
+    "content_length": 165
+  },
+  {
+    "timestamp": "2026-03-26T08:19:47Z",
+    "source_file": "robotics_twitter.txt",
+    "source_folder": "Needs_Action",
+    "platform": "twitter",
+    "success": false,
+    "message": "Could not successfully click Post button (automated or manual)",
+    "error": "Post button click failed",
+    "content_length": 165
+  },
+  {
+    "timestamp": "2026-03-26T08:36:46Z",
+    "source_file": "auto_post_robotics_instagram.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": true,
+    "message": "Post published successfully",
+    "error": null,
+    "content_length": 206
+  },
+  {
+    "timestamp": "2026-03-26T08:44:22Z",
+    "source_file": "auto_post_farming_ai_facebook.txt",
+    "source_folder": "Needs_Action",
+    "platform": "facebook",
+    "success": true,
+    "message": "Post published successfully",
+    "error": null,
+    "content_length": 645
+  },
+  {
+    "timestamp": "2026-03-26T08:46:52Z",
+    "source_file": "auto_post_farming_ai_instagram.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": true,
+    "message": "Post published successfully",
+    "error": null,
+    "content_length": 242
+  },
+  {
+    "timestamp": "2026-03-26T08:50:18Z",
+    "source_file": "auto_post_farming_ai_linkedin.txt",
+    "source_folder": "Needs_Action",
+    "platform": "linkedin",
+    "success": true,
+    "message": "Post published successfully",
+    "error": null,
+    "content_length": 679
+  },
+  {
+    "timestamp": "2026-03-26T08:54:43Z",
+    "source_file": "auto_post_farming_ai_twitter.txt",
+    "source_folder": "Needs_Action",
+    "platform": "twitter",
+    "success": false,
+    "message": "Could not successfully click Post button (automated or manual)",
+    "error": "Post button click failed",
+    "content_length": 142
+  },
+  {
+    "timestamp": "2026-03-26T09:02:49Z",
+    "source_file": "auto_post_farming_ai_twitter.txt",
+    "source_folder": "Needs_Action",
+    "platform": "twitter",
+    "success": false,
+    "message": "Could not click Post button - button may be disabled due to image upload issue",
+    "error": "Post button click failed",
+    "content_length": 142
+  },
+  {
+    "timestamp": "2026-03-26T09:07:40Z",
+    "source_file": "auto_post_farming_ai_twitter.txt",
+    "source_folder": "Needs_Action",
+    "platform": "twitter",
+    "success": false,
+    "message": "Could not click Post button - button may be disabled due to image upload issue",
+    "error": "Post button click failed",
+    "content_length": 142
+  },
+  {
+    "timestamp": "2026-03-26T09:29:44Z",
+    "source_file": "auto_post_farming_ai_twitter.txt",
+    "source_folder": "Needs_Action",
+    "platform": "twitter",
+    "success": true,
+    "message": "Tweet posted successfully",
+    "error": null,
+    "content_length": 142
+  },
+  {
+    "timestamp": "2026-03-26T09:40:59Z",
+    "source_file": "ai_dailyfuture_twitter.txt",
+    "source_folder": "Needs_Action",
+    "platform": "twitter",
+    "success": true,
+    "message": "Tweet posted successfully",
+    "error": null,
+    "content_length": 125
+  },
+  {
+    "timestamp": "2026-03-26T09:42:20Z",
+    "source_file": "ai_dailylife_linkedin.txt",
+    "source_folder": "Needs_Action",
+    "platform": "linkedin",
+    "success": true,
+    "message": "Post published successfully",
+    "error": null,
+    "content_length": 346
+  },
+  {
+    "timestamp": "2026-03-26T09:45:23Z",
+    "source_file": "ai_indailylife_instagram.txt",
+    "source_folder": "Needs_Action",
+    "platform": "instagram",
+    "success": true,
+    "message": "Post published successfully",
+    "error": null,
+    "content_length": 178
+  },
+  {
+    "timestamp": "2026-03-26T09:48:51Z",
+    "source_file": "ai_infuturelife_facebook.txt",
+    "source_folder": "Needs_Action",
+    "platform": "facebook",
+    "success": true,
+    "message": "Post published successfully",
+    "error": null,
+    "content_length": 354
+  },
+  {
+    "timestamp": "2026-03-26T09:51:13Z",
+    "source_file": "auto_post_ai_dailyfuture_twitter.txt",
+    "source_folder": "Needs_Action",
+    "platform": "twitter",
+    "success": true,
+    "message": "Tweet posted successfully",
+    "error": null,
+    "content_length": 125
+  },
+  {
+    "timestamp": "2026-03-26T10:01:02Z",
+    "source_file": "auto_post_ai_infuturelife_facebook.txt",
+    "source_folder": "Needs_Action",
+    "platform": "facebook",
+    "success": true,
+    "message": "Post published successfully",
+    "error": null,
+    "content_length": 354
+  },
+  {
+    "timestamp": "2026-03-26T10:09:27Z",
+    "source_file": "ai_infuturelife_facebook.txt",
+    "source_folder": "Needs_Action",
+    "platform": "facebook",
+    "success": true,
+    "message": "Post published successfully",
+    "error": null,
+    "content_length": 354
+  },
+  {
+    "timestamp": "2026-03-26T10:14:06Z",
+    "source_file": "ai_infuturelife_facebook.txt",
+    "source_folder": "Needs_Action",
+    "platform": "facebook",
+    "success": true,
+    "message": "Post published successfully",
+    "error": null,
+    "content_length": 354
+  },
+  {
+    "timestamp": "2026-03-26T10:18:20Z",
+    "source_file": "ai_pro_facebook.txt",
+    "source_folder": "Needs_Action",
+    "platform": "facebook",
+    "success": true,
+    "message": "Post published successfully",
+    "error": null,
+    "content_length": 564
+  }
+]
